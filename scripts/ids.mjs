@@ -54,7 +54,15 @@ async function identifiers(dir) {
 const first = t => (Array.isArray(t) ? first(t[0]) : typeof t === "object" && t ? first(t.path) : t)
 const itemTextures = async () => {
 	const d = (await jsonc("resource_pack/textures/item_texture.json")).texture_data
-	return id => first(d[id]?.textures)
+	// Many item IDs have no key in item_texture.json (the game hardcodes them), so also try texture files by name
+	const tree = await (await get("https://api.github.com/repos/Mojang/bedrock-samples/git/trees/main?recursive=1")).json()
+	const files = new Set(tree.tree.map(t => t.path).filter(p => p.startsWith("resource_pack/textures/items/") && p.endsWith(".png")).map(p => p.slice(14, -4)))
+	const guesses = id => {
+		const alt = id.replace(/^golden_/, "gold_").replace(/^wooden_/, "wood_")
+		const [a, ...rest] = id.split("_")
+		return [id, alt, `${rest.join("_")}_${a}`, `${alt.split("_").slice(1).join("_")}_${alt.split("_")[0]}`]
+	}
+	return id => first(d[id]?.textures) ?? guesses(id).map(g => `textures/items/${g}`).find(g => files.has(g))
 }
 const blockTextures = async () => {
 	const terrain = (await jsonc("resource_pack/textures/terrain_texture.json")).texture_data
