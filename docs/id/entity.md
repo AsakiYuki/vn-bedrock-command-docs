@@ -1,18 +1,18 @@
 ---
-title: Entity IDs
+title: Danh sách ID thực thể
 ---
 
-# Entity IDs
+# Danh sách ID thực thể
 
-Identifiers of every entity type, used in selectors (`type=`), `/summon`, and `/event`. 131 entries for Minecraft Bedrock 1.26.70.3, generated from Mojang's official data.
+ID của mọi loại thực thể (Entity), dùng trong bộ chọn (`type=`), `/summon` và `/event`. Gồm 131 mục cho Minecraft Bedrock 1.26.70.3, tạo từ dữ liệu chính thức của Mojang.
 
-## Examples
+## Ví dụ
 
 ```mccommand
 /summon minecraft:creeper ~ ~ ~
 /kill @e[type=zombie]
 ```
 
-The `minecraft:` prefix is optional in selectors and `/summon`.
+Tiền tố `minecraft:` có thể bỏ qua trong bộ chọn và `/summon`.
 
-## List
+## Danh sách

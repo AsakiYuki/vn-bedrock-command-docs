@@ -1,17 +1,17 @@
 ---
-title: Biome IDs
+title: Danh sách ID quần xã
 ---
 
-# Biome IDs
+# Danh sách ID quần xã
 
-Identifiers of every biome, used in `/locate biome`. 90 entries for Minecraft Bedrock 1.26.70.3, generated from Mojang's official data.
+ID của mọi quần xã (Biome), dùng trong `/locate biome`. Gồm 90 mục cho Minecraft Bedrock 1.26.70.3, tạo từ dữ liệu chính thức của Mojang.
 
-## Examples
+## Ví dụ
 
 ```mccommand
 /locate biome plains
 ```
 
-Use the ID without the `minecraft:` prefix.
+Dùng ID không kèm tiền tố `minecraft:`.
 
-## List
+## Danh sách

@@ -16,20 +16,20 @@ Wiki tiếng Việt về Command trong **Minecraft Bedrock Edition**: lệnh nà
 | [Command Block là gì](./co-ban/command-block.md) | Ba loại Command Block, cách lấy, cách bật và cách chạy |
 | [Bộ chọn mục tiêu](./co-ban/bo-chon-muc-tieu.md) | `@p`, `@a`, `@e`, `@s` và các tham số trong `[ ]` |
 
-### ID lists
+### Danh sách ID
 | Page | Contents |
 |---|---|
-| [Entity IDs](./id/entity.md) | Every entity type |
-| [Item IDs](./id/item.md) | Every item |
-| [Block IDs](./id/block.md) | Every block |
-| [Block states](./id/blockstate.md) | Block states and their values |
-| [Effect IDs](./id/effect.md) | Every status effect |
-| [Enchantment IDs](./id/enchantment.md) | Every enchantment |
-| [Biome IDs](./id/biome.md) | Every biome |
-| [Game rules](./id/gamerule.md) | Every game rule |
-| [Particle IDs](./id/particle.md) | Every particle |
-| [Fog IDs](./id/fog.md) | Every fog |
-| [Sound IDs](./id/sound.md) | Every sound event |
+| [Danh sách ID thực thể](./id/entity.md) | Toàn bộ ID thực thể |
+| [Danh sách ID vật phẩm](./id/item.md) | Toàn bộ ID vật phẩm |
+| [Danh sách ID khối](./id/block.md) | Toàn bộ ID khối |
+| [Danh sách Block state](./id/blockstate.md) | Toàn bộ Block state |
+| [Danh sách ID hiệu ứng](./id/effect.md) | Toàn bộ ID hiệu ứng |
+| [Danh sách ID phù phép](./id/enchantment.md) | Toàn bộ ID phù phép |
+| [Danh sách ID quần xã](./id/biome.md) | Toàn bộ ID quần xã |
+| [Danh sách Game rule](./id/gamerule.md) | Toàn bộ Game rule |
+| [Danh sách ID hạt](./id/particle.md) | Toàn bộ ID hạt |
+| [Danh sách ID sương mù](./id/fog.md) | Toàn bộ ID sương mù |
+| [Danh sách ID âm thanh](./id/sound.md) | Toàn bộ ID âm thanh |
 
 ### Người chơi và vật phẩm
 | Trang | Nội dung |

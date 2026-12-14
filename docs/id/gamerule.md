@@ -1,18 +1,18 @@
 ---
-title: Game rules
+title: Danh sách Game rule
 ---
 
-# Game rules
+# Danh sách Game rule
 
-Every game rule accepted by `/gamerule`. 38 entries for Minecraft Bedrock 1.26.70.3, generated from Mojang's official data.
+Mọi game rule mà `/gamerule` chấp nhận. Gồm 38 mục cho Minecraft Bedrock 1.26.70.3, tạo từ dữ liệu chính thức của Mojang.
 
-## Examples
+## Ví dụ
 
 ```mccommand
 /gamerule keepinventory true
 /gamerule randomtickspeed 3
 ```
 
-Boolean rules take `true` or `false`; integer rules take a number.
+Rule kiểu boolean nhận `true` hoặc `false`, rule kiểu số nguyên nhận một con số.
 
-## List
+## Danh sách

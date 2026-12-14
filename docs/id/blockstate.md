@@ -1,17 +1,17 @@
 ---
-title: Block states
+title: Danh sách Block state
 ---
 
-# Block states
+# Danh sách Block state
 
-Every block state, its type and its allowed values. Used inside `[ ]` after a block ID. 163 entries for Minecraft Bedrock 1.26.70.3, generated from Mojang's official data.
+Mọi block state cùng kiểu dữ liệu và các giá trị hợp lệ. Dùng trong `[ ]` sau ID khối. Gồm 163 mục cho Minecraft Bedrock 1.26.70.3, tạo từ dữ liệu chính thức của Mojang.
 
-## Examples
+## Ví dụ
 
 ```mccommand
 /setblock ~ ~ ~ oak_stairs ["weirdo_direction"=1]
 ```
 
-Values of type `string` need quotes; `int` and `bool` do not.
+Giá trị kiểu `string` cần đặt trong dấu nháy kép, kiểu `int` và `bool` thì không.
 
-## List
+## Danh sách

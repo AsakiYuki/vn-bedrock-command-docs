@@ -1,17 +1,17 @@
 ---
-title: Particle IDs
+title: Danh sách ID hạt
 ---
 
-# Particle IDs
+# Danh sách ID hạt
 
-Identifiers of every particle, used in `/particle`. 194 entries for Minecraft Bedrock 1.26.70.3, generated from Mojang's official data.
+ID của mọi loại hạt (Particle), dùng trong `/particle`. Gồm 194 mục cho Minecraft Bedrock 1.26.70.3, tạo từ dữ liệu chính thức của Mojang.
 
-## Examples
+## Ví dụ
 
 ```mccommand
 /particle minecraft:heart_particle ~ ~1 ~
 ```
 
-Particle IDs are given with the `minecraft:` prefix.
+ID hạt viết kèm tiền tố `minecraft:`.
 
-## List
+## Danh sách

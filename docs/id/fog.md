@@ -1,17 +1,17 @@
 ---
-title: Fog IDs
+title: Danh sách ID sương mù
 ---
 
-# Fog IDs
+# Danh sách ID sương mù
 
-Identifiers of every fog, used in `/fog`. 81 entries for Minecraft Bedrock 1.26.70.3, generated from Mojang's official data.
+ID của mọi loại sương mù (Fog), dùng trong `/fog`. Gồm 81 mục cho Minecraft Bedrock 1.26.70.3, tạo từ dữ liệu chính thức của Mojang.
 
-## Examples
+## Ví dụ
 
 ```mccommand
 /fog @s push minecraft:fog_hell test
 ```
 
-The last argument is a name you choose, used later to pop the fog.
+Đối số cuối là tên do bạn tự đặt, dùng sau này để gỡ sương mù đó.
 
-## List
+## Danh sách

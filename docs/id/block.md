@@ -1,18 +1,18 @@
 ---
-title: Block IDs
+title: Danh sách ID khối
 ---
 
-# Block IDs
+# Danh sách ID khối
 
-Identifiers of every block, used in `/setblock`, `/fill`, `/clone` and `/testforblock`. 1493 entries for Minecraft Bedrock 1.26.70.3, generated from Mojang's official data.
+ID của mọi khối (Block), dùng trong `/setblock`, `/fill`, `/clone` và `/testforblock`. Gồm 1493 mục cho Minecraft Bedrock 1.26.70.3, tạo từ dữ liệu chính thức của Mojang.
 
-## Examples
+## Ví dụ
 
 ```mccommand
 /setblock ~ ~ ~ stone
 /fill ~ ~ ~ ~5 ~5 ~5 glass
 ```
 
-The `minecraft:` prefix is optional. Block states go in square brackets, see [Block states](./blockstate.md).
+Tiền tố `minecraft:` có thể bỏ qua. Block state viết trong dấu ngoặc vuông, xem [Block state](./blockstate.md).
 
-## List
+## Danh sách

@@ -1,17 +1,17 @@
 ---
-title: Enchantment IDs
+title: Danh sách ID phù phép
 ---
 
-# Enchantment IDs
+# Danh sách ID phù phép
 
-Identifiers of every enchantment, used in `/enchant`. 42 entries for Minecraft Bedrock 1.26.70.3, generated from Mojang's official data.
+ID của mọi phù phép (Enchantment), dùng trong `/enchant`. Gồm 42 mục cho Minecraft Bedrock 1.26.70.3, tạo từ dữ liệu chính thức của Mojang.
 
-## Examples
+## Ví dụ
 
 ```mccommand
 /enchant @s sharpness 5
 ```
 
-Level must not exceed the enchantment's maximum unless the command allows it.
+Cấp độ không được vượt quá cấp tối đa của phù phép đó.
 
-## List
+## Danh sách

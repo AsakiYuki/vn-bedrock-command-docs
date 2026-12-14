@@ -1,18 +1,18 @@
 ---
-title: Item IDs
+title: Danh sách ID vật phẩm
 ---
 
-# Item IDs
+# Danh sách ID vật phẩm
 
-Identifiers of every item, used in `/give`, `/clear`, `/replaceitem` and `hasitem`. 1651 entries for Minecraft Bedrock 1.26.70.3, generated from Mojang's official data.
+ID của mọi vật phẩm, dùng trong `/give`, `/clear`, `/replaceitem` và `hasitem`. Gồm 1651 mục cho Minecraft Bedrock 1.26.70.3, tạo từ dữ liệu chính thức của Mojang.
 
-## Examples
+## Ví dụ
 
 ```mccommand
 /give @s diamond_sword 1
 /clear @a apple
 ```
 
-The `minecraft:` prefix is optional.
+Tiền tố `minecraft:` có thể bỏ qua.
 
-## List
+## Danh sách

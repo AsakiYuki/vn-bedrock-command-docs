@@ -1,18 +1,18 @@
 ---
-title: Effect IDs
+title: Danh sách ID hiệu ứng
 ---
 
-# Effect IDs
+# Danh sách ID hiệu ứng
 
-Identifiers of every status effect, used in `/effect`. 38 entries for Minecraft Bedrock 1.26.70.3, generated from Mojang's official data.
+ID của mọi hiệu ứng (Status Effect), dùng trong `/effect`. Gồm 38 mục cho Minecraft Bedrock 1.26.70.3, tạo từ dữ liệu chính thức của Mojang.
 
-## Examples
+## Ví dụ
 
 ```mccommand
 /effect @s speed 30 1
 /effect @s clear
 ```
 
-Duration is in seconds; the amplifier starts at 0.
+Thời gian tính bằng giây, mức hiệu ứng (amplifier) bắt đầu từ 0.
 
-## List
+## Danh sách
