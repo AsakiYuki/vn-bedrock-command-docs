@@ -4,7 +4,7 @@ title: /setblock
 
 # /setblock
 
-> Cú pháp đã đối chiếu với dữ liệu lệnh chính thức của Mojang (bedrock-samples). Các ví dụ chưa được thử trong game.
+> Áp dụng cho Minecraft Bedrock 1.26.70.3. Cú pháp lấy từ dữ liệu lệnh chính thức của Mojang (bedrock-samples). Các ví dụ chưa được thử trong game.
 
 ## Công dụng
 
