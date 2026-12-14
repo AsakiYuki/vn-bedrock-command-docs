@@ -14,6 +14,8 @@ const get = async url => {
 	return r
 }
 const json = async p => (await get(`${RAW}/${p}`)).json()
+// Mojang's texture files start with a // comment line
+const jsonc = async p => JSON.parse((await (await get(`${RAW}/${p}`)).text()).replace(/^\s*\/\/.*$/gm, ""))
 const names = async p => (await json(`metadata/vanilladata_modules/${p}.json`)).data_items.map(i => i.name)
 const short = id => id.replace(/^minecraft:/, "")
 
@@ -48,26 +50,66 @@ async function identifiers(dir) {
 	return [...new Set(ids)]
 }
 
+// Extra cell after the visible columns: texture path (no extension), used by the site as an icon.
+const first = t => (Array.isArray(t) ? first(t[0]) : typeof t === "object" && t ? first(t.path) : t)
+const itemTextures = async () => {
+	const d = (await jsonc("resource_pack/textures/item_texture.json")).texture_data
+	return id => first(d[id]?.textures)
+}
+const blockTextures = async () => {
+	const terrain = (await jsonc("resource_pack/textures/terrain_texture.json")).texture_data
+	const blocks = await jsonc("resource_pack/blocks.json")
+	return id => {
+		const t = blocks[id]?.textures
+		const key = typeof t === "object" && t ? (t.up ?? t.side ?? Object.values(t)[0]) : t
+		return first(terrain[key]?.textures)
+	}
+}
+const withIcon = (rows, icon) => rows.map(r => (icon(r[0]) ? [...r, icon(r[0])] : r))
+
+// Mojang's data has no max levels (the game hardcodes them), so this table is by hand. Check it against /enchant when a version adds one.
+const MAX_LEVEL = Object.fromEntries(
+	Object.entries({
+		1: "aqua_affinity binding bow_infinity channeling flame mending multishot silk_touch vanishing",
+		2: "fire_aspect frost_walker knockback punch",
+		3: "depth_strider fortune looting loyalty luck_of_the_sea lunge lure quick_charge respiration riptide soul_speed swift_sneak thorns unbreaking wind_burst",
+		4: "blast_protection breach feather_falling fire_protection piercing projectile_protection protection",
+		5: "bane_of_arthropods density efficiency impaling power sharpness smite",
+	}).flatMap(([n, ids]) => ids.split(" ").map(id => [id, n])),
+)
+
 const TYPES = {
-	entity: async () => ({
-		columns: ["ID", "Name"],
-		rows: withNames(await names("mojang-entities"), id => [`entity.${id}.name`]),
-	}),
-	item: async () => ({
-		columns: ["ID", "Name"],
-		rows: withNames(await names("mojang-items"), id => [`item.${id}.name`, `tile.${id}.name`]),
-	}),
-	block: async () => ({
-		columns: ["ID", "Name"],
-		rows: withNames(await names("mojang-blocks"), id => [`tile.${id}.name`]),
-	}),
+	entity: async () => {
+		const tex = await itemTextures() // the spawn egg stands in for the entity
+		return {
+			columns: ["ID", "Name"],
+			rows: withIcon(withNames(await names("mojang-entities"), id => [`entity.${id}.name`]), id => tex(`spawn_egg_${id}`)),
+		}
+	},
+	item: async () => {
+		const [items, blocks] = [await itemTextures(), await blockTextures()]
+		return {
+			columns: ["ID", "Name"],
+			rows: withIcon(
+				withNames(await names("mojang-items"), id => [`item.${id}.name`, `tile.${id}.name`]),
+				id => items(id) ?? items(`${id}_spawn_egg`) ?? blocks(id),
+			),
+		}
+	},
+	block: async () => {
+		const tex = await blockTextures()
+		return {
+			columns: ["ID", "Name"],
+			rows: withIcon(withNames(await names("mojang-blocks"), id => [`tile.${id}.name`]), tex),
+		}
+	},
 	effect: async () => ({
 		columns: ["ID", "Name"],
 		rows: withNames(await names("mojang-effects"), id => [`effect.${id}`]),
 	}),
 	enchantment: async () => ({
-		columns: ["ID", "Name"],
-		rows: withNames(await names("mojang-enchantments"), id => [`enchantment.${id}`]),
+		columns: ["ID", "Name", "Max level"],
+		rows: withNames(await names("mojang-enchantments"), id => [`enchantment.${id}`]).map(r => [...r, MAX_LEVEL[r[0]] ?? "?"]),
 	}),
 	biome: async () => ({ columns: ["ID", "Name"], rows: withNames(await names("mojang-biomes"), () => []) }),
 	blockstate: async () => {
@@ -91,7 +133,10 @@ const TYPES = {
 	fog: async () => ({ columns: ["ID"], rows: sorted((await identifiers("fogs")).map(i => [i])) }),
 	sound: async () => {
 		const d = await json("resource_pack/sounds/sound_definitions.json")
-		return { columns: ["ID"], rows: sorted(Object.keys(d.sound_definitions ?? d).map(i => [i])) }
+		const defs = d.sound_definitions ?? d
+		// Extra cell: the sample files ("|"-separated, no extension) the game picks from
+		const files = id => (defs[id].sounds ?? []).map(x => (typeof x === "string" ? x : x.name)).filter(Boolean).join("|")
+		return { columns: ["ID", "Variants"], rows: sorted(Object.keys(defs).map(i => [i, String((defs[i].sounds ?? []).length), files(i)])) }
 	},
 }
 

@@ -12,6 +12,6 @@ ID của mọi phù phép (Enchantment), dùng trong `/enchant`. Gồm 42 mục 
 /enchant @s sharpness 5
 ```
 
-Cấp độ không được vượt quá cấp tối đa của phù phép đó.
+Cấp độ không được vượt quá cấp tối đa trong bảng bên dưới (cột này ghi tay, dữ liệu Mojang không có).
 
 ## Danh sách
