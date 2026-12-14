@@ -4,7 +4,7 @@ title: /give
 
 # /give
 
-> Trang này là bản nháp, chưa được thử trong game.
+> Cú pháp đã đối chiếu với dữ liệu lệnh chính thức của Mojang (bedrock-samples). Các ví dụ chưa được thử trong game.
 
 ## Công dụng
 
@@ -59,6 +59,7 @@ Bạn nhận 1 Cúp kim cương không thể vứt ra khỏi kho đồ và khôn
 
 ## Lưu ý
 
+- Cần bật Cheats trong World. Lệnh này đòi quyền OP.
 - Kho đồ đầy thì vật phẩm rơi xuống đất cạnh Player.
 - Tên vật phẩm viết bằng ID tiếng Anh, không dùng tên tiếng Việt. Tra ID ở [Minecraft Item AUX IDs](/aux-ids).
 - Dùng `@a` trong Repeat Command Block sẽ đưa vật phẩm mỗi tick.
