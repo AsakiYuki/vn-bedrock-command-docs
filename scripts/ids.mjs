@@ -143,8 +143,15 @@ const TYPES = {
 		const d = await json("resource_pack/sounds/sound_definitions.json")
 		const defs = d.sound_definitions ?? d
 		// Extra cell: the sample files ("|"-separated, no extension) the game picks from
-		const files = id => (defs[id].sounds ?? []).map(x => (typeof x === "string" ? x : x.name)).filter(Boolean).join("|")
-		return { columns: ["ID", "Variants"], rows: sorted(Object.keys(defs).map(i => [i, String((defs[i].sounds ?? []).length), files(i)])) }
+		// bedrock-samples ships only part of the sound files, so keep just those that exist (the site fetches ".fsb")
+		const tree = await (await get("https://api.github.com/repos/Mojang/bedrock-samples/git/trees/main?recursive=1")).json()
+		const have = new Set(tree.tree.map(t => t.path).filter(p => p.endsWith(".fsb")).map(p => p.slice(14, -4)))
+		const files = id =>
+			(defs[id].sounds ?? [])
+				.map(x => (typeof x === "string" ? x : x.name))
+				.filter(f => f && have.has(f))
+				.join("|")
+		return { columns: ["ID", "Variants"], rows: sorted(Object.keys(defs).map(i => [i, String((defs[i].sounds ?? []).length), files(i)].filter((c, n) => n < 2 || c))) }
 	},
 }
 
