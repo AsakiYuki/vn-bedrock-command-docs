@@ -16,6 +16,21 @@ Wiki tiếng Việt về Command trong **Minecraft Bedrock Edition**: lệnh nà
 | [Command Block là gì](./co-ban/command-block.md) | Ba loại Command Block, cách lấy, cách bật và cách chạy |
 | [Bộ chọn mục tiêu](./co-ban/bo-chon-muc-tieu.md) | `@p`, `@a`, `@e`, `@s` và các tham số trong `[ ]` |
 
+### ID lists
+| Page | Contents |
+|---|---|
+| [Entity IDs](./id/entity.md) | Every entity type |
+| [Item IDs](./id/item.md) | Every item |
+| [Block IDs](./id/block.md) | Every block |
+| [Block states](./id/blockstate.md) | Block states and their values |
+| [Effect IDs](./id/effect.md) | Every status effect |
+| [Enchantment IDs](./id/enchantment.md) | Every enchantment |
+| [Biome IDs](./id/biome.md) | Every biome |
+| [Game rules](./id/gamerule.md) | Every game rule |
+| [Particle IDs](./id/particle.md) | Every particle |
+| [Fog IDs](./id/fog.md) | Every fog |
+| [Sound IDs](./id/sound.md) | Every sound event |
+
 ### Người chơi và vật phẩm
 | Trang | Nội dung |
 |---|---|
