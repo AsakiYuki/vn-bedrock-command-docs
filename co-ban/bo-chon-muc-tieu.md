@@ -19,10 +19,12 @@ Bộ chọn mục tiêu (selector) cho Command biết nó tác động lên ai h
 `<biến>` là một trong năm chữ sau:
 
 - `@p` là Player gần nhất
-- `@r` là một Player ngẫu nhiên
+- `@r` là một Player ngẫu nhiên (thêm `type=` thì chọn ngẫu nhiên trong loại Entity đó)
 - `@a` là tất cả Player
 - `@e` là tất cả Entity (Player, Mob, vật phẩm rơi...)
 - `@s` là chính thứ đang chạy Command
+
+Ngoài ra có `@initiator`, là Player đang nói chuyện với NPC, chỉ dùng trong Dialogue.
 
 Phần `[ ]` là tùy chọn, dùng để lọc bớt mục tiêu.
 
@@ -34,7 +36,7 @@ Phần `[ ]` là tùy chọn, dùng để lọc bớt mục tiêu.
 | `name=` | Tên của mục tiêu |
 | `tag=` | Mục tiêu có Tag này. Thêm `!` trước giá trị để loại ra |
 | `r=` | Bán kính tối đa tính từ chỗ chạy Command |
-| `c=` | Số mục tiêu lấy ra |
+| `c=` | Số mục tiêu lấy ra. Số dương lấy các mục tiêu gần nhất, số âm lấy các mục tiêu xa nhất |
 
 ## Ví dụ
 
@@ -52,5 +54,5 @@ Giết mọi Zombie trong vòng 10 Block quanh chỗ chạy Command.
 
 ## Lưu ý
 
-- `@s` thường dùng trong `/execute` hoặc Function, vì Command Block không phải là Player.
+- `@s` là Entity đang chạy Command, không riêng Player. Command Block là Block chứ không phải Entity nên không có `@s`. Dùng `/execute as <mục tiêu> run ...` để có `@s`.
 - Dùng `@e` không có `type=` sẽ chọn cả vật phẩm rơi và các Entity ẩn, dễ gây tác dụng ngoài ý muốn.

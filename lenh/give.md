@@ -13,11 +13,9 @@ title: /give
 ## Đối tượng có thể dùng Command
 
 - Player có OP
-- Chủ Map
 - Command Block
-- `/execute`
-- `/function`
 - NPC
+- Function và `/execute` (chạy với quyền của nơi gọi nó)
 - Addon (script)
 
 ## Cú pháp
@@ -36,6 +34,7 @@ title: /give
   - Bỏ qua thì mặc định là 0
 - `[components: json]` là các thành phần thêm vào vật phẩm, viết dạng JSON
   - Chỉ dùng được khi đã điền `amount` và `data`
+  - Chỉ hỗ trợ các thành phần `can_place_on`, `can_destroy`, `item_lock` và `keep_on_death`
 
 ### Ví dụ
 
