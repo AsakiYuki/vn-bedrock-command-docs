@@ -22,3 +22,11 @@ Wiki tiếng Việt về Command trong **Minecraft Bedrock Edition**: lệnh nà
 | [/give](./lenh/give.md) | Đưa vật phẩm cho Player |
 | [/effect](./lenh/effect.md) | Thêm hoặc xóa hiệu ứng |
 | [/teleport (/tp)](./lenh/teleport.md) | Dịch chuyển Player hoặc Entity |
+| [/gamemode](./lenh/gamemode.md) | Đổi chế độ chơi |
+| [/kill](./lenh/kill.md) | Giết Entity hoặc Player |
+| [/summon](./lenh/summon.md) | Triệu hồi Entity |
+| [/setblock](./lenh/setblock.md) | Đặt một Block |
+| [/fill](./lenh/fill.md) | Lấp đầy một vùng bằng Block |
+| [/time](./lenh/time.md) | Đặt hoặc xem thời gian trong World |
+| [/weather](./lenh/weather.md) | Đổi thời tiết |
+| [/say](./lenh/say.md) | Gửi tin nhắn vào khung chat |
