@@ -21,18 +21,18 @@ title: /give
 ## Cú pháp
 
 ```mccommand
-/give <player: target> <itemName: Item> [amount: int] [data: int] [components: json]
+/give <player: SELECTION> <itemName: ITEM> [amount: INT] [data: INT] [components: JSON_OBJECT]
 ```
 
-- `<player: target>` là người nhận
+- `<player: SELECTION>` là người nhận
   - Có thể là tên Player hoặc bộ chọn như `@s`, `@a`
-- `<itemName: Item>` là vật phẩm, ví dụ `diamond_sword`
+- `<itemName: ITEM>` là vật phẩm, ví dụ `diamond_sword`
   - Có thể viết `minecraft:diamond_sword`, bỏ `minecraft:` cũng được
-- `[amount: int]` là số lượng
+- `[amount: INT]` là số lượng
   - Bỏ qua thì mặc định là 1
-- `[data: int]` là giá trị data của vật phẩm
+- `[data: INT]` là giá trị data của vật phẩm
   - Bỏ qua thì mặc định là 0
-- `[components: json]` là các thành phần thêm vào vật phẩm, viết dạng JSON
+- `[components: JSON_OBJECT]` là các thành phần thêm vào vật phẩm, viết dạng JSON
   - Chỉ dùng được khi đã điền `amount` và `data`
   - Chỉ hỗ trợ các thành phần `can_place_on`, `can_destroy`, `item_lock` và `keep_on_death`
 

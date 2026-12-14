@@ -23,49 +23,49 @@ Thêm hoặc xóa hiệu ứng (Status Effect) cho Player hoặc Entity.
 Thêm hiệu ứng:
 
 ```mccommand
-/effect <player: target> <effect: Effect> [seconds: int] [amplifier: int] [hideParticles: Boolean]
+/effect <player: SELECTION> <effect: EFFECT> [seconds: INT] [amplifier: INT] [hideParticles: BOOLEAN]
 ```
 
-- `<player: target>` là mục tiêu
+- `<player: SELECTION>` là mục tiêu
   - Có thể là Player hoặc Entity khác
-- `<effect: Effect>` là hiệu ứng, ví dụ `speed`, `regeneration`, `night_vision`
-- `[seconds: int]` là thời gian, tính bằng giây
+- `<effect: EFFECT>` là hiệu ứng, ví dụ `speed`, `regeneration`, `night_vision`
+- `[seconds: INT]` là thời gian, tính bằng giây
   - Bỏ qua thì dùng thời gian mặc định của game
-- `[amplifier: int]` là cấp của hiệu ứng, bắt đầu từ 0
+- `[amplifier: INT]` là cấp của hiệu ứng, bắt đầu từ 0
   - 0 là cấp I, 1 là cấp II, 2 là cấp III...
-- `[hideParticles: Boolean]` là ẩn hạt hiệu ứng quanh người
+- `[hideParticles: BOOLEAN]` là ẩn hạt hiệu ứng quanh người
   - `true` là ẩn, `false` là hiện
 
 Thêm hiệu ứng không bao giờ hết:
 
 ```mccommand
-/effect <player: target> <effect: Effect> infinite [amplifier: int] [hideParticles: Boolean]
+/effect <player: SELECTION> <effect: EFFECT> infinite [amplifier: INT] [hideParticles: BOOLEAN]
 ```
 
 Xóa hiệu ứng:
 
 ```mccommand
-/effect <player: target> clear [effect: Effect]
+/effect <player: SELECTION> clear [effect: EFFECT]
 ```
 
-- Bỏ `[effect: Effect]` thì xóa mọi hiệu ứng của mục tiêu
+- Bỏ `[effect: EFFECT]` thì xóa mọi hiệu ứng của mục tiêu
 
 ### Ví dụ
 
 ```mccommand
-/effect @s speed 60 1
+/effect <player: SELECTION> <effect: EFFECT> [seconds: INT] [amplifier: INT] [hideParticles: BOOLEAN]
 ```
 
 Bạn chạy nhanh cấp II trong 60 giây.
 
 ```mccommand
-/effect @a night_vision infinite 0 true
+/effect <player: SELECTION> <effect: EFFECT> infinite [amplifier: INT] [hideParticles: BOOLEAN]
 ```
 
 Mọi Player nhìn được trong bóng tối mãi mãi và không thấy hạt hiệu ứng.
 
 ```mccommand
-/effect @s clear
+/effect <player: SELECTION> clear [effect: EFFECT]
 ```
 
 Xóa mọi hiệu ứng của bạn.
