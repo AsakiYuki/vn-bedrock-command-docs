@@ -20,7 +20,7 @@ title: /testfor
 
 ## Cú pháp
 
-```
+```mccommand
 /testfor <victim: SELECTION>
 ```
 
@@ -29,19 +29,19 @@ title: /testfor
 
 ### Ví dụ
 
-```
+```mccommand
 /testfor @a
 ```
 
 Đếm và liệt kê tất cả Player đang có trong World.
 
-```
+```mccommand
 /testfor @p[r=10]
 ```
 
 Kiểm tra xem có Player nào trong bán kính 10 Block tính từ nơi chạy lệnh hay không.
 
-```
+```mccommand
 /testfor @e[type=zombie]
 ```
 

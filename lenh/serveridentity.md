@@ -16,7 +16,7 @@ Quản lý khóa định danh (server identity key) của server với các thao
 
 ## Cú pháp
 
-```
+```mccommand
 /serveridentity <action: SERVERIDENTITYACTION>
 ```
 
@@ -27,19 +27,19 @@ Quản lý khóa định danh (server identity key) của server với các thao
 
 ### Ví dụ
 
-```
+```mccommand
 /serveridentity status
 ```
 
 Hiển thị trạng thái khóa định danh hiện tại của server (CẦN KIỂM TRA).
 
-```
+```mccommand
 /serveridentity save
 ```
 
 Lưu khóa định danh của server (CẦN KIỂM TRA).
 
-```
+```mccommand
 /serveridentity delete
 ```
 

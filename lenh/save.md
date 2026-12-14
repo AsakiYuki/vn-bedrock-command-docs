@@ -16,7 +16,7 @@ Kiểm soát hoặc kiểm tra cách game lưu dữ liệu World xuống ổ đ�
 
 ## Cú pháp
 
-```
+```mccommand
 /save <mode: SAVEMODE>
 ```
 
@@ -27,19 +27,19 @@ Kiểm soát hoặc kiểm tra cách game lưu dữ liệu World xuống ổ đ�
 
 ### Ví dụ
 
-```
+```mccommand
 /save hold
 ```
 
 Bắt đầu tạm dừng ghi dữ liệu World xuống ổ đĩa để chuẩn bị sao lưu.
 
-```
+```mccommand
 /save query
 ```
 
 Kiểm tra xem quá trình chuẩn bị sao lưu đã xong chưa; nếu xong, liệt kê các tệp World cần sao chép.
 
-```
+```mccommand
 /save resume
 ```
 

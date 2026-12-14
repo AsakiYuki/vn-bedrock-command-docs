@@ -14,7 +14,7 @@ Command Block là Block dùng để chạy Command mà không cần gõ vào khu
 
 Bạn cần quyền OP và bật Cheats trong World. Gõ vào khung chat:
 
-```
+```mccommand
 /give @s command_block
 ```
 

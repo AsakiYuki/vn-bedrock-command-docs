@@ -20,7 +20,7 @@ Xóa điểm hồi sinh cá nhân của Player.
 
 ## Cú pháp
 
-```
+```mccommand
 /clearspawnpoint [player: SELECTION]
 ```
 
@@ -30,19 +30,19 @@ Xóa điểm hồi sinh cá nhân của Player.
 
 ### Ví dụ
 
-```
+```mccommand
 /clearspawnpoint
 ```
 
 Xóa điểm hồi sinh cá nhân của chính bạn.
 
-```
+```mccommand
 /clearspawnpoint @a
 ```
 
 Xóa điểm hồi sinh cá nhân của mọi Player.
 
-```
+```mccommand
 /clearspawnpoint Steve
 ```
 

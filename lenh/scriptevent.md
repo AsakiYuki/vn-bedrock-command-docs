@@ -20,7 +20,7 @@ Kích hoạt một sự kiện script kèm mã định danh và tin nhắn. Lệ
 
 ## Cú pháp
 
-```
+```mccommand
 /scriptevent <messageId: ID> <message: MESSAGE_ROOT>
 ```
 
@@ -31,13 +31,13 @@ Kích hoạt một sự kiện script kèm mã định danh và tin nhắn. Lệ
 
 ### Ví dụ
 
-```
+```mccommand
 /scriptevent my_addon:give_reward vip
 ```
 
 Gửi sự kiện có ID `my_addon:give_reward` kèm tin nhắn `vip` tới Script API đang lắng nghe trong World.
 
-```
+```mccommand
 /scriptevent map:announce Xin chao moi nguoi
 ```
 

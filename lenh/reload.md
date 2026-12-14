@@ -20,7 +20,7 @@ Tải lại toàn bộ file Function và script từ tất cả behavior pack đ
 
 ## Cú pháp
 
-```
+```mccommand
 /reload
 ```
 
@@ -28,7 +28,7 @@ Lệnh này không có tham số.
 
 ### Ví dụ
 
-```
+```mccommand
 /reload
 ```
 

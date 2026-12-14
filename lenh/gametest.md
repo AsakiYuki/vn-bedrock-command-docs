@@ -20,7 +20,7 @@ Chạy, tạo và quản lý các bài kiểm thử tự động của GameTest 
 
 ## Cú pháp
 
-```
+```mccommand
 /gametest run <testName: GAMETESTNAME> [rotationSteps: INT]
 /gametest runset <tag list (optional flags 'withoutTags' and 'rotationSteps'): MESSAGE_ROOT>
 /gametest runthis
@@ -47,25 +47,25 @@ Ngoài ra còn một số dạng ít dùng hơn.
 
 ### Ví dụ
 
-```
+```mccommand
 /gametest run mypack:basic_test
 ```
 
 Chạy bài kiểm thử có tên `mypack:basic_test` tại nơi chạy lệnh.
 
-```
+```mccommand
 /gametest runset suite:all
 ```
 
 Chạy tất cả bài kiểm thử có gắn tag `suite:all`.
 
-```
+```mccommand
 /gametest create test_redstone 5 5 5
 ```
 
 Tạo một khung cấu trúc bài kiểm thử mới tên `test_redstone` với kích thước 5x5x5 Block.
 
-```
+```mccommand
 /gametest stopall
 ```
 

@@ -20,7 +20,7 @@ Thay đổi hoặc kiểm tra thời tiết hiện tại trong World.
 
 ## Cú pháp
 
-```
+```mccommand
 /weather <type: WEATHERTYPE> [duration: INT]
 /weather query
 ```
@@ -35,19 +35,19 @@ Thay đổi hoặc kiểm tra thời tiết hiện tại trong World.
 
 ### Ví dụ
 
-```
+```mccommand
 /weather clear
 ```
 
 Chuyển thời tiết trong World sang trời quang, dừng mưa hoặc giông.
 
-```
+```mccommand
 /weather thunder
 ```
 
 Chuyển thời tiết sang mưa giông kèm sấm sét.
 
-```
+```mccommand
 /weather query
 ```
 

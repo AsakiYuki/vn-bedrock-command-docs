@@ -22,7 +22,7 @@ Thêm hoặc xóa hiệu ứng (Status Effect) cho Player hoặc Entity.
 
 Thêm hiệu ứng:
 
-```
+```mccommand
 /effect <player: target> <effect: Effect> [seconds: int] [amplifier: int] [hideParticles: Boolean]
 ```
 
@@ -38,13 +38,13 @@ Thêm hiệu ứng:
 
 Thêm hiệu ứng không bao giờ hết:
 
-```
+```mccommand
 /effect <player: target> <effect: Effect> infinite [amplifier: int] [hideParticles: Boolean]
 ```
 
 Xóa hiệu ứng:
 
-```
+```mccommand
 /effect <player: target> clear [effect: Effect]
 ```
 
@@ -52,19 +52,19 @@ Xóa hiệu ứng:
 
 ### Ví dụ
 
-```
+```mccommand
 /effect @s speed 60 1
 ```
 
 Bạn chạy nhanh cấp II trong 60 giây.
 
-```
+```mccommand
 /effect @a night_vision infinite 0 true
 ```
 
 Mọi Player nhìn được trong bóng tối mãi mãi và không thấy hạt hiệu ứng.
 
-```
+```mccommand
 /effect @s clear
 ```
 

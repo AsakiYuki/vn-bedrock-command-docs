@@ -20,7 +20,7 @@ Cho Entity cưỡi lên Entity khác, cho Entity xuống khỏi vật cưỡi, �
 
 ## Cú pháp
 
-```
+```mccommand
 /ride <riders: SELECTION> start_riding <ride: SELECTION> [teleportRules: TELEPORTRULES] [howToFill: FILLTYPE]
 /ride <riders: SELECTION> stop_riding
 /ride <rides: SELECTION> evict_riders
@@ -57,31 +57,31 @@ Cho Entity cưỡi lên Entity khác, cho Entity xuống khỏi vật cưỡi, �
 
 ### Ví dụ
 
-```
+```mccommand
 /ride @s start_riding @e[type=horse,c=1]
 ```
 
 Bạn được đưa lên cưỡi con Ngựa gần nhất (nếu Ngựa đó còn chỗ và có thể cưỡi được).
 
-```
+```mccommand
 /ride @s stop_riding
 ```
 
 Bạn xuống khỏi Entity mà mình đang cưỡi.
 
-```
+```mccommand
 /ride @e[type=boat] evict_riders
 ```
 
 Mọi Entity đang ngồi trên các chiếc Thuyền bị đẩy xuống.
 
-```
+```mccommand
 /ride @s summon_ride horse
 ```
 
 Triệu hồi một con Ngựa và cho bạn cưỡi lên nó.
 
-```
+```mccommand
 /ride @e[type=horse,c=1] summon_rider zombie
 ```
 

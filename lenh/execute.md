@@ -22,7 +22,7 @@ Chạy một Command khác dưới ngữ cảnh mới (thay đổi Entity thực
 
 `/execute` ghép nhiều nhánh con nối tiếp nhau, mỗi nhánh đổi một thứ, rồi kết thúc bằng `run <Command>`. Các dạng dưới đây lấy nguyên văn từ dữ liệu của Mojang:
 
-```
+```mccommand
 /execute as <origin: SELECTION> <chainedCommand: EXECUTECHAINEDOPTION_0>
 /execute at <origin: SELECTION> <chainedCommand: EXECUTECHAINEDOPTION_0>
 /execute in <dimension: DIMENSION> <chainedCommand: EXECUTECHAINEDOPTION_0>
@@ -83,37 +83,37 @@ Với nhánh điều kiện, phần `[chainedCommand]` ở cuối là tùy chọ
 
 ### Ví dụ
 
-```
+```mccommand
 /execute as @a run give @s apple 1
 ```
 
 Chạy `/give` với tư cách từng Player, đưa 1 Táo cho mọi Player.
 
-```
+```mccommand
 /execute at @a run setblock ~ ~-1 ~ gold_block
 ```
 
 Đặt `gold_block` ngay dưới chân mỗi Player (do `at @a` đã dời vị trí chạy lệnh sang từng Player nên `~ ~-1 ~` tính từ vị trí của mỗi Player).
 
-```
+```mccommand
 /execute as @a at @s if block ~ ~-1 ~ diamond_block run give @s emerald 1
 ```
 
 Đưa 1 Ngọc lục bảo cho mỗi Player đang đứng trên `diamond_block`.
 
-```
+```mccommand
 /execute as @a at @s if score @s coin matches 10.. run say Du tien
 ```
 
 Với mỗi Player có từ 10 điểm trở lên ở objective `coin`, gửi dòng `Du tien`. Objective phải được tạo trước bằng `/scoreboard objectives add coin dummy`.
 
-```
+```mccommand
 /execute in nether run summon blaze 0 64 0
 ```
 
 Triệu hồi một Blaze tại tọa độ `0 64 0` của Nether, dù bạn đang đứng ở chiều không gian nào.
 
-```
+```mccommand
 /execute unless entity @e[type=zombie] run say Khong con Zombie nao
 ```
 

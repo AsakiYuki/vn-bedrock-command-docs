@@ -16,7 +16,7 @@ Tải lại cấu hình giới hạn gói tin (packet limit config) từ file. L
 
 ## Cú pháp
 
-```
+```mccommand
 /reloadpacketlimitconfig
 ```
 
@@ -24,7 +24,7 @@ Lệnh này không có tham số.
 
 ### Ví dụ
 
-```
+```mccommand
 /reloadpacketlimitconfig
 ```
 

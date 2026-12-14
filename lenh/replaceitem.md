@@ -20,7 +20,7 @@ Thay thế hoặc đặt vật phẩm vào một ô cụ thể trong kho đồ c
 
 ## Cú pháp
 
-```
+```mccommand
 /replaceitem block <position: POSITION> slot.container <slotId: INT> <itemName: ITEM> [amount: INT] [data: INT] [components: JSON_OBJECT]
 /replaceitem entity <target: SELECTION> <slotType: ENTITYEQUIPMENTSLOT> <slotId: INT> <itemName: ITEM> [amount: INT] [data: INT] [components: JSON_OBJECT]
 /replaceitem block <position: POSITION> slot.container <slotId: INT> <oldItemHandling: REPLACEMODE> <itemName: ITEM> [amount: INT] [data: INT] [components: JSON_OBJECT]
@@ -52,25 +52,25 @@ Thay thế hoặc đặt vật phẩm vào một ô cụ thể trong kho đồ c
 
 ### Ví dụ
 
-```
+```mccommand
 /replaceitem entity @s slot.weapon.mainhand 0 diamond_sword
 ```
 
 Đặt 1 Kiếm kim cương vào tay chính của bạn, ghi đè vật phẩm đang cầm nếu có.
 
-```
+```mccommand
 /replaceitem entity @a slot.armor.head 0 keep iron_helmet
 ```
 
 Đội 1 Mũ sắt cho mọi Player đang không đội mũ; Player đã đội mũ sẵn sẽ không bị thay đổi.
 
-```
+```mccommand
 /replaceitem block ~ ~1 ~ slot.container 0 apple 10
 ```
 
 Đặt 10 Táo vào ô đầu tiên (ô `0`) của Block chứa đồ nằm ngay phía trên vị trí chạy lệnh, ghi đè vật phẩm cũ nếu có.
 
-```
+```mccommand
 /replaceitem entity @s slot.hotbar 0 diamond_pickaxe 1 0 {"item_lock":{"mode":"lock_in_slot"}}
 ```
 

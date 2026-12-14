@@ -20,7 +20,7 @@ Bật, tắt hoặc kiểm tra quyền điều khiển (input) của Player lên
 
 ## Cú pháp
 
-```
+```mccommand
 /inputpermission set <targets: SELECTION> <permission: PERMISSION> <state: STATE>
 /inputpermission query <targets: SELECTION> <permission: PERMISSION> [state: STATE]
 ```
@@ -48,25 +48,25 @@ Bật, tắt hoặc kiểm tra quyền điều khiển (input) của Player lên
 
 ### Ví dụ
 
-```
+```mccommand
 /inputpermission set @a movement disabled
 ```
 
 Chặn thao tác di chuyển của mọi Player.
 
-```
+```mccommand
 /inputpermission set @s camera disabled
 ```
 
 Khóa góc nhìn của chính bạn, không thể xoay camera.
 
-```
+```mccommand
 /inputpermission set @a movement enabled
 ```
 
 Bật lại thao tác di chuyển cho mọi Player.
 
-```
+```mccommand
 /inputpermission query @a jump disabled
 ```
 

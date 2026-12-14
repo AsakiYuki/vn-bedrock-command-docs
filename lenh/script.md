@@ -16,7 +16,7 @@ title: /script
 
 ## Cú pháp
 
-```
+```mccommand
 /script debugger listen <port: INT>
 /script debugger connect [host: ID] [port: INT]
 /script debugger close
@@ -41,43 +41,43 @@ title: /script
 
 ### Ví dụ
 
-```
+```mccommand
 /script debugger listen 19144
 ```
 
 Mở cổng `19144` để trình gỡ lỗi kết nối vào phiên chạy script hiện tại.
 
-```
+```mccommand
 /script debugger connect localhost 19144
 ```
 
 Kết nối tới trình gỡ lỗi đang lắng nghe tại `localhost` ở cổng `19144`.
 
-```
+```mccommand
 /script debugger close
 ```
 
 Đóng phiên kết nối trình gỡ lỗi đang hoạt động.
 
-```
+```mccommand
 /script profiler start
 ```
 
 Bắt đầu đo hiệu năng các script đang chạy trong World.
 
-```
+```mccommand
 /script profiler stop
 ```
 
 Dừng đo hiệu năng và lưu lại kết quả (CẦN KIỂM TRA).
 
-```
+```mccommand
 /script diagnostics startcapture
 ```
 
 Bắt đầu thu thập dữ liệu chẩn đoán của script.
 
-```
+```mccommand
 /script diagnostics stopcapture
 ```
 

@@ -20,7 +20,7 @@ Gửi tin nhắn định dạng JSON (`rawtext`) vào khung chat của Player m�
 
 ## Cú pháp
 
-```
+```mccommand
 /tellraw <target: SELECTION> <raw json message: JSON_OBJECT>
 ```
 
@@ -32,19 +32,19 @@ Gửi tin nhắn định dạng JSON (`rawtext`) vào khung chat của Player m�
 
 ### Ví dụ
 
-```
+```mccommand
 /tellraw @a {"rawtext":[{"text":"Chào mừng đến với World!"}]}
 ```
 
 Mọi Player thấy dòng chữ `Chào mừng đến với World!` trong khung chat.
 
-```
+```mccommand
 /tellraw @s {"rawtext":[{"text":"Xin chào, "},{"selector":"@s"},{"text":"!"}]}
 ```
 
 Bạn thấy dòng chữ chào kèm tên của chính mình trong khung chat.
 
-```
+```mccommand
 /tellraw @a {"rawtext":[{"text":"§aBạn đã hoàn thành nhiệm vụ!"}]}
 ```
 

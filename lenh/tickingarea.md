@@ -20,7 +20,7 @@ Thêm, xóa, xem danh sách hoặc cài đặt tải trước (preload) cho các
 
 ## Cú pháp
 
-```
+```mccommand
 /tickingarea add <from: POSITION> <to: POSITION> [name: ID] [preload: BOOLEAN]
 /tickingarea add circle <center: POSITION> <radius: INT> [name: ID] [preload: BOOLEAN]
 /tickingarea remove <position: POSITION>
@@ -53,25 +53,25 @@ Thêm, xóa, xem danh sách hoặc cài đặt tải trước (preload) cho các
 
 ### Ví dụ
 
-```
+```mccommand
 /tickingarea add 0 0 0 32 0 32 hub
 ```
 
 Tạo một vùng ticking area hình chữ nhật tên `hub` bao phủ các chunk từ tọa độ `0 0 0` đến `32 0 32` trong chiều không gian hiện tại.
 
-```
+```mccommand
 /tickingarea add circle ~ ~ ~ 2 spawn_area
 ```
 
 Tạo một vùng ticking area hình tròn tên `spawn_area` có tâm tại vị trí chạy lệnh với bán kính 2 chunk.
 
-```
+```mccommand
 /tickingarea list all-dimensions
 ```
 
 Liệt kê tất cả các vùng ticking area đang có ở mọi chiều không gian trong World.
 
-```
+```mccommand
 /tickingarea remove hub
 ```
 

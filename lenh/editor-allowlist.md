@@ -16,7 +16,7 @@ Quản lý danh sách cho phép (allowlist) của Editor. Lệnh này dành cho 
 
 ## Cú pháp
 
-```
+```mccommand
 /editor-allowlist reload
 ```
 
@@ -24,7 +24,7 @@ Quản lý danh sách cho phép (allowlist) của Editor. Lệnh này dành cho 
 
 ### Ví dụ
 
-```
+```mccommand
 /editor-allowlist reload
 ```
 

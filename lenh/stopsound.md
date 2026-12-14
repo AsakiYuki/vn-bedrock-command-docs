@@ -20,7 +20,7 @@ Dừng âm thanh đang phát đối với Player.
 
 ## Cú pháp
 
-```
+```mccommand
 /stopsound <player: SELECTION> [sound: ID]
 ```
 
@@ -31,19 +31,19 @@ Dừng âm thanh đang phát đối với Player.
 
 ### Ví dụ
 
-```
+```mccommand
 /stopsound @s
 ```
 
 Dừng mọi âm thanh đang phát với bạn.
 
-```
+```mccommand
 /stopsound @a mob.enderdragon.growl
 ```
 
 Dừng âm thanh tiếng gầm của Ender Dragon (nếu đang phát) đối với mọi Player.
 
-```
+```mccommand
 /stopsound Steve music.game
 ```
 

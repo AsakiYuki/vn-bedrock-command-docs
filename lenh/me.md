@@ -20,7 +20,7 @@ Hiển thị một tin nhắn về bản thân trong khung chat cho mọi Player
 
 ## Cú pháp
 
-```
+```mccommand
 /me <message: MESSAGE_ROOT>
 ```
 
@@ -29,13 +29,13 @@ Hiển thị một tin nhắn về bản thân trong khung chat cho mọi Player
 
 ### Ví dụ
 
-```
+```mccommand
 /me đang đi đào kim cương
 ```
 
 Nếu tên của bạn là Steve, khung chat hiển thị `* Steve đang đi đào kim cương` cho mọi Player.
 
-```
+```mccommand
 /me đang đi tìm @r
 ```
 

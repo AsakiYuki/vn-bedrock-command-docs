@@ -20,7 +20,7 @@ Triệu hồi một Entity vào World.
 
 ## Cú pháp
 
-```
+```mccommand
 /summon <entityType: ENTITYTYPE> [spawnPos: POSITION_FLOAT] [yRot: RVAL] [xRot: RVAL] [spawnEvent: ENTITYEVENTS] [nameTag: ID]
 /summon <entityType: ENTITYTYPE> <nameTag: ID> [spawnPos: POSITION_FLOAT]
 /summon <entityType: ENTITYTYPE> [spawnPos: POSITION_FLOAT] facing <lookAtPosition: POSITION_FLOAT> [spawnEvent: ENTITYEVENTS] [nameTag: ID]
@@ -45,25 +45,25 @@ Triệu hồi một Entity vào World.
 
 ### Ví dụ
 
-```
+```mccommand
 /summon zombie
 ```
 
 Triệu hồi 1 Zombie ngay tại vị trí chạy lệnh.
 
-```
+```mccommand
 /summon lightning_bolt ~ ~ ~5
 ```
 
 Triệu hồi 1 tia sét tại vị trí cách nơi chạy lệnh 5 Block theo trục Z.
 
-```
+```mccommand
 /summon pig "Heo Con" ~ ~1 ~
 ```
 
 Triệu hồi 1 con heo có tên `Heo Con` cao hơn vị trí chạy lệnh 1 Block.
 
-```
+```mccommand
 /summon creeper ~ ~ ~5 facing @p minecraft:become_charged
 ```
 

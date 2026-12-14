@@ -20,7 +20,7 @@ Hiển thị, điều chỉnh hoặc xóa chữ tiêu đề trên màn hình c�
 
 ## Cú pháp
 
-```
+```mccommand
 /titleraw <player: SELECTION> clear
 /titleraw <player: SELECTION> reset
 /titleraw <player: SELECTION> <titleLocation: TITLERAWSET> <raw json titleText: JSON_OBJECT>
@@ -40,25 +40,25 @@ Hiển thị, điều chỉnh hoặc xóa chữ tiêu đề trên màn hình c�
 
 ### Ví dụ
 
-```
+```mccommand
 /titleraw @a title {"rawtext":[{"text":"Chào mừng!"}]}
 ```
 
 Mọi Player thấy dòng chữ "Chào mừng!" hiện lớn ở giữa màn hình.
 
-```
+```mccommand
 /titleraw @s actionbar {"rawtext":[{"text":"Người chơi: "},{"selector":"@s"}]}
 ```
 
 Phía trên thanh vật phẩm của bạn hiện dòng chữ "Người chơi: " kèm tên của chính bạn.
 
-```
+```mccommand
 /titleraw @a times 10 40 10
 ```
 
 Đặt thời gian hiện dần là 10 tick, giữ nguyên là 40 tick và mờ dần là 10 tick cho các tiêu đề tiếp theo của mọi Player.
 
-```
+```mccommand
 /titleraw @a clear
 ```
 

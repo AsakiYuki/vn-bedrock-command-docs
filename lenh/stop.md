@@ -16,7 +16,7 @@ Dừng server (dành cho dedicated server).
 
 ## Cú pháp
 
-```
+```mccommand
 /stop
 ```
 
@@ -24,7 +24,7 @@ Lệnh này không có tham số.
 
 ### Ví dụ
 
-```
+```mccommand
 /stop
 ```
 

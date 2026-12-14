@@ -20,7 +20,7 @@ title: /gamemode
 
 ## Cú pháp
 
-```
+```mccommand
 /gamemode <gameMode: GAMEMODE> [player: SELECTION]
 /gamemode <gameMode: INT> [player: SELECTION]
 ```
@@ -39,25 +39,25 @@ title: /gamemode
 
 ### Ví dụ
 
-```
+```mccommand
 /gamemode creative
 ```
 
 Chuyển bạn sang chế độ Sáng tạo.
 
-```
+```mccommand
 /gamemode a @a
 ```
 
 Chuyển mọi Player sang chế độ Phiêu lưu.
 
-```
+```mccommand
 /gamemode 0 @p
 ```
 
 Chuyển Player gần nhất sang chế độ Sinh tồn.
 
-```
+```mccommand
 /gamemode default @s
 ```
 

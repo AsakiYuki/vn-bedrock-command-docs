@@ -16,7 +16,7 @@ Xem danh sách, tải lại và áp dụng cấp quyền cho Player. Lệnh này
 
 ## Cú pháp
 
-```
+```mccommand
 /permission <action: PERMISSIONSACTION>
 /permission <action: PERMISSIONSACTION> <player: SELECTION> [permission: PERMISSIONLEVEL]
 ```
@@ -34,25 +34,25 @@ Xem danh sách, tải lại và áp dụng cấp quyền cho Player. Lệnh này
 
 ### Ví dụ
 
-```
+```mccommand
 /permission list
 ```
 
 Hiển thị danh sách quyền hiện tại.
 
-```
+```mccommand
 /permission reload
 ```
 
 Tải lại và áp dụng cấu hình quyền.
 
-```
+```mccommand
 /permission set Steve operator
 ```
 
 Đặt quyền của Player tên `Steve` thành `operator` (có OP).
 
-```
+```mccommand
 /permission set Alex visitor
 ```
 

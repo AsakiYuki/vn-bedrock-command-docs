@@ -20,7 +20,7 @@ Tạo hiệu ứng rung camera cho Player với cường độ và thời lượ
 
 ## Cú pháp
 
-```
+```mccommand
 /camerashake add <player: SELECTION> [intensity: VAL] [seconds: VAL] [shakeType: CAMERASHAKETYPE]
 /camerashake stop [player: SELECTION]
 ```
@@ -41,19 +41,19 @@ Tạo hiệu ứng rung camera cho Player với cường độ và thời lượ
 
 ### Ví dụ
 
-```
+```mccommand
 /camerashake add @s 0.5 3
 ```
 
 Camera của bạn rung với cường độ `0.5` trong `3` giây.
 
-```
+```mccommand
 /camerashake add @a 1.5 2 rotational
 ```
 
 Camera của mọi Player rung theo kiểu xoay với cường độ `1.5` trong `2` giây.
 
-```
+```mccommand
 /camerashake stop @a
 ```
 

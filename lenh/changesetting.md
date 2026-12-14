@@ -16,7 +16,7 @@ Thay đổi một cài đặt trên dedicated server trong lúc server đang ch�
 
 ## Cú pháp
 
-```
+```mccommand
 /changesetting allow-cheats <value: BOOLEAN>
 /changesetting difficulty <value: DIFFICULTY>
 /changesetting difficulty <value: INT>
@@ -30,19 +30,19 @@ Thay đổi một cài đặt trên dedicated server trong lúc server đang ch�
 
 ### Ví dụ
 
-```
+```mccommand
 /changesetting allow-cheats true
 ```
 
 Bật Cheats trên dedicated server đang chạy.
 
-```
+```mccommand
 /changesetting difficulty hard
 ```
 
 Đổi độ khó của World trên dedicated server sang Hard.
 
-```
+```mccommand
 /changesetting difficulty 1
 ```
 

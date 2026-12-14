@@ -20,7 +20,7 @@ Xóa vật phẩm khỏi kho đồ của Player.
 
 ## Cú pháp
 
-```
+```mccommand
 /clear [player: SELECTION] [itemName: ITEM] [data: INT] [maxCount: INT]
 ```
 
@@ -40,25 +40,25 @@ Xóa vật phẩm khỏi kho đồ của Player.
 
 ### Ví dụ
 
-```
+```mccommand
 /clear @s
 ```
 
 Xóa toàn bộ vật phẩm trong kho đồ của bạn.
 
-```
+```mccommand
 /clear @a apple
 ```
 
 Xóa hết Táo trong kho đồ của mọi Player.
 
-```
+```mccommand
 /clear @s diamond -1 5
 ```
 
 Xóa tối đa 5 Kim cương khỏi kho đồ của bạn.
 
-```
+```mccommand
 /clear @p diamond_sword 0 0
 ```
 

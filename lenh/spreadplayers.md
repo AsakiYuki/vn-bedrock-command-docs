@@ -20,7 +20,7 @@ Dịch chuyển các Entity đến các vị trí ngẫu nhiên trên mặt đ�
 
 ## Cú pháp
 
-```
+```mccommand
 /spreadplayers <x: RVAL> <z: RVAL> <spreadDistance: VAL> <maxRange: VAL> <victim: SELECTION> [maxHeight: RVAL]
 ```
 
@@ -39,19 +39,19 @@ Dịch chuyển các Entity đến các vị trí ngẫu nhiên trên mặt đ�
 
 ### Ví dụ
 
-```
+```mccommand
 /spreadplayers 0 0 10 50 @a
 ```
 
 Dịch chuyển ngẫu nhiên mọi Player vào vùng quanh tọa độ `X = 0, Z = 0` trong phạm vi 50 Block mỗi chiều, các Player cách nhau ít nhất 10 Block.
 
-```
+```mccommand
 /spreadplayers ~ ~ 5 20 @e[type=sheep]
 ```
 
 Dịch chuyển ngẫu nhiên mọi con cừu vào vùng quanh vị trí chạy lệnh trong phạm vi 20 Block mỗi chiều, các con cừu cách nhau ít nhất 5 Block.
 
-```
+```mccommand
 /spreadplayers 100 100 10 30 @a 80
 ```
 

@@ -20,7 +20,7 @@ Bật, cấu hình hoặc tắt tính năng hỗ trợ ngắm mục tiêu (Aim A
 
 ## Cú pháp
 
-```
+```mccommand
 /aimassist <players: SELECTION> set [x angle: VAL] [y angle: VAL] [max distance: VAL] [target mode: AIMASSISTTARGETMODE] [preset id: ID]
 /aimassist <players: SELECTION> clear
 ```
@@ -43,19 +43,19 @@ Bật, cấu hình hoặc tắt tính năng hỗ trợ ngắm mục tiêu (Aim A
 
 ### Ví dụ
 
-```
+```mccommand
 /aimassist @s set
 ```
 
 Bật hỗ trợ ngắm mục tiêu cho bạn với các tham số mặc định.
 
-```
+```mccommand
 /aimassist @a set 30 30 8 distance
 ```
 
 Bật hỗ trợ ngắm mục tiêu cho mọi Player với góc ngang 30, góc dọc 30, khoảng cách tối đa 8 và chế độ ưu tiên theo khoảng cách (`distance`).
 
-```
+```mccommand
 /aimassist @s clear
 ```
 

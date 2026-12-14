@@ -16,7 +16,7 @@ Cấp quyền OP cho một Player.
 
 ## Cú pháp
 
-```
+```mccommand
 /op <player: SELECTION>
 ```
 
@@ -26,19 +26,19 @@ Cấp quyền OP cho một Player.
 
 ### Ví dụ
 
-```
+```mccommand
 /op Steve
 ```
 
 Cấp quyền OP cho Player tên `Steve`.
 
-```
+```mccommand
 /op "Alex 01"
 ```
 
 Cấp quyền OP cho Player tên `Alex 01`.
 
-```
+```mccommand
 /op @p
 ```
 

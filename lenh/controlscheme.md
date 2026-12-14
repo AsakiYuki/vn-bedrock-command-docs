@@ -20,7 +20,7 @@ title: /controlscheme
 
 ## Cú pháp
 
-```
+```mccommand
 /controlscheme <players: SELECTION> set <control scheme: CONTROLSCHEME>
 /controlscheme <players: SELECTION> clear
 ```
@@ -38,19 +38,19 @@ title: /controlscheme
 
 ### Ví dụ
 
-```
+```mccommand
 /controlscheme @s set camera_relative
 ```
 
 Đặt kiểu điều khiển của bạn sang `camera_relative`.
 
-```
+```mccommand
 /controlscheme @a set locked_player_relative_strafe
 ```
 
 Đặt kiểu điều khiển của mọi Player sang `locked_player_relative_strafe`.
 
-```
+```mccommand
 /controlscheme @a clear
 ```
 

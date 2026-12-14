@@ -20,7 +20,7 @@ Sao chép các Block từ một vùng này sang một vùng khác trong World.
 
 ## Cú pháp
 
-```
+```mccommand
 /clone <begin: POSITION> <end: POSITION> <destination: POSITION> [maskMode: MASKMODE] [cloneMode: CLONEMODE]
 /clone <begin: POSITION> <end: POSITION> <destination: POSITION> filtered <cloneMode: CLONEMODE> <tileName: BLOCK> [blockStates: BLOCK_STATE_ARRAY]
 ```
@@ -43,19 +43,19 @@ Sao chép các Block từ một vùng này sang một vùng khác trong World.
 
 ### Ví dụ
 
-```
+```mccommand
 /clone 0 64 0 5 68 5 20 64 0
 ```
 
 Sao chép toàn bộ Block trong khối hộp từ tọa độ `0 64 0` đến `5 68 5` sang vùng đích bắt đầu từ góc `20 64 0`.
 
-```
+```mccommand
 /clone ~1 ~ ~1 ~5 ~4 ~5 ~10 ~ ~1 masked move
 ```
 
 Di chuyển các Block (trừ không khí) trong vùng từ `~1 ~ ~1` đến `~5 ~4 ~5` (tính từ vị trí chạy lệnh) sang vùng đích bắt đầu từ `~10 ~ ~1`, đồng thời xóa vùng nguồn thành không khí.
 
-```
+```mccommand
 /clone 0 64 0 10 70 10 20 64 0 filtered normal stone
 ```
 

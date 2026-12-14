@@ -20,7 +20,7 @@ Mở hộp thoại NPC cho Player hoặc thay đổi scene hội thoại của N
 
 ## Cú pháp
 
-```
+```mccommand
 /dialogue open <npc: SELECTION> <player: SELECTION> [sceneName: ID]
 /dialogue change <npc: SELECTION> <sceneName: ID> [players: SELECTION]
 ```
@@ -39,19 +39,19 @@ Mở hộp thoại NPC cho Player hoặc thay đổi scene hội thoại của N
 
 ### Ví dụ
 
-```
+```mccommand
 /dialogue open @e[type=npc,name=Guide,c=1] @p
 ```
 
 Mở hộp thoại hiện tại của NPC tên `Guide` cho Player gần vị trí chạy lệnh nhất.
 
-```
+```mccommand
 /dialogue open @e[type=npc,name=Guide,c=1] @s intro_scene
 ```
 
 Mở trực tiếp scene `intro_scene` từ NPC tên `Guide` cho chính người chạy lệnh.
 
-```
+```mccommand
 /dialogue change @e[type=npc,name=Guide,c=1] quest_done @p
 ```
 

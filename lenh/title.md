@@ -20,7 +20,7 @@ Hiển thị, chỉnh thời gian hoặc xóa chữ tiêu đề trên màn hình
 
 ## Cú pháp
 
-```
+```mccommand
 /title <player: SELECTION> clear
 /title <player: SELECTION> reset
 /title <player: SELECTION> <titleLocation: TITLESET> <titleText: MESSAGE_ROOT>
@@ -43,25 +43,25 @@ Hiển thị, chỉnh thời gian hoặc xóa chữ tiêu đề trên màn hình
 
 ### Ví dụ
 
-```
+```mccommand
 /title @a title Chào mừng đến World
 ```
 
 Hiện dòng chữ lớn "Chào mừng đến World" ở giữa màn hình của mọi Player.
 
-```
+```mccommand
 /title @s actionbar Đã lưu vị trí
 ```
 
 Hiện dòng chữ "Đã lưu vị trí" phía trên thanh hotbar của bạn.
 
-```
+```mccommand
 /title @a times 20 60 20
 ```
 
 Đặt thời gian tiêu đề cho mọi Player: hiện dần trong 20 tick (1 giây), giữ nguyên 60 tick (3 giây) và mờ dần trong 20 tick (1 giây).
 
-```
+```mccommand
 /title @a clear
 ```
 

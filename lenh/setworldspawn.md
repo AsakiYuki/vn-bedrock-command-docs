@@ -20,7 +20,7 @@ title: /setworldspawn
 
 ## Cú pháp
 
-```
+```mccommand
 /setworldspawn [spawnPoint: POSITION_FLOAT]
 ```
 
@@ -30,19 +30,19 @@ title: /setworldspawn
 
 ### Ví dụ
 
-```
+```mccommand
 /setworldspawn
 ```
 
 Đặt điểm hồi sinh của World ngay tại vị trí hiện tại của nơi chạy lệnh.
 
-```
+```mccommand
 /setworldspawn 0 64 0
 ```
 
 Đặt điểm hồi sinh của World tại tọa độ `0 64 0`.
 
-```
+```mccommand
 /setworldspawn ~ ~5 ~
 ```
 

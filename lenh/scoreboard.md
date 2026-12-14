@@ -20,7 +20,7 @@ Theo dõi, tính toán và hiển thị điểm số cho các mục tiêu (objec
 
 ## Cú pháp
 
-```
+```mccommand
 /scoreboard objectives add <objective: SCOREBOARDOBJECTIVES> dummy [displayName: ID]
 /scoreboard objectives remove <objective: SCOREBOARDOBJECTIVES>
 /scoreboard objectives list
@@ -59,25 +59,25 @@ Theo dõi, tính toán và hiển thị điểm số cho các mục tiêu (objec
 
 ### Ví dụ
 
-```
+```mccommand
 /scoreboard objectives add coin dummy "Xu"
 ```
 
 Tạo mục tiêu tên `coin` với tên hiển thị là `Xu`.
 
-```
+```mccommand
 /scoreboard objectives setdisplay sidebar coin
 ```
 
 Hiển thị bảng điểm `coin` ở cạnh phải màn hình.
 
-```
+```mccommand
 /scoreboard players add @s coin 10
 ```
 
 Cộng thêm 10 điểm vào mục tiêu `coin` của bạn.
 
-```
+```mccommand
 /scoreboard players operation @s total += @s coin
 ```
 

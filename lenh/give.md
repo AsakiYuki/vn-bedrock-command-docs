@@ -20,7 +20,7 @@ title: /give
 
 ## Cú pháp
 
-```
+```mccommand
 /give <player: target> <itemName: Item> [amount: int] [data: int] [components: json]
 ```
 
@@ -38,19 +38,19 @@ title: /give
 
 ### Ví dụ
 
-```
+```mccommand
 /give @s diamond_sword
 ```
 
 Bạn nhận 1 Kiếm kim cương.
 
-```
+```mccommand
 /give @a apple 5
 ```
 
 Mọi Player nhận 5 Táo.
 
-```
+```mccommand
 /give @s diamond_pickaxe 1 0 {"item_lock":{"mode":"lock_in_inventory"},"keep_on_death":{}}
 ```
 

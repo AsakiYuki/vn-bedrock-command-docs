@@ -12,7 +12,7 @@ Bộ chọn mục tiêu (selector) cho Command biết nó tác động lên ai h
 
 ## Cú pháp
 
-```
+```mccommand
 @<biến>[<tham số>=<giá trị>,...]
 ```
 
@@ -40,13 +40,13 @@ Phần `[ ]` là tùy chọn, dùng để lọc bớt mục tiêu.
 
 ## Ví dụ
 
-```
+```mccommand
 /kill @e[type=zombie,r=10]
 ```
 
 Giết mọi Zombie trong vòng 10 Block quanh chỗ chạy Command.
 
-```
+```mccommand
 /give @a[tag=vip] diamond 1
 ```
 

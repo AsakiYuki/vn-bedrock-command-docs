@@ -17,7 +17,7 @@ Chuyển một Player sang một server khác. Lệnh này dùng trong môi trư
 
 ## Cú pháp
 
-```
+```mccommand
 /transfer <pfidOrMSA: ID> <server: ID> [port: INT]
 ```
 
@@ -28,13 +28,13 @@ Chuyển một Player sang một server khác. Lệnh này dùng trong môi trư
 
 ### Ví dụ
 
-```
+```mccommand
 /transfer 1A2B3C4D5E6F7890 play.example.com
 ```
 
 Chuyển Player có mã định danh `1A2B3C4D5E6F7890` sang server `play.example.com`.
 
-```
+```mccommand
 /transfer 1A2B3C4D5E6F7890 play.example.com 19132
 ```
 

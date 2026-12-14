@@ -17,7 +17,7 @@ Gửi yêu cầu hiển thị một gói (offer) trong cửa hàng tới Player 
 
 ## Cú pháp
 
-```
+```mccommand
 /sendshowstoreoffer <player: SELECTION> <redirectType: REDIRECTLOCATION> <offerId: ID>
 /sendshowstoreoffer <player: SELECTION> server
 ```
@@ -32,19 +32,19 @@ Gửi yêu cầu hiển thị một gói (offer) trong cửa hàng tới Player 
 
 ### Ví dụ
 
-```
+```mccommand
 /sendshowstoreoffer @a marketplace 00000000-0000-0000-0000-000000000000
 ```
 
 Gửi yêu cầu hiển thị gói Marketplace có ID `00000000-0000-0000-0000-000000000000` cho mọi Player.
 
-```
+```mccommand
 /sendshowstoreoffer Steve character 00000000-0000-0000-0000-000000000000
 ```
 
 Gửi yêu cầu hiển thị gói thuộc mục `character` có ID `00000000-0000-0000-0000-000000000000` cho Player tên Steve.
 
-```
+```mccommand
 /sendshowstoreoffer @p server
 ```
 

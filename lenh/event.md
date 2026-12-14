@@ -20,7 +20,7 @@ Kích hoạt một sự kiện (event) trên Entity được chỉ định, dùn
 
 ## Cú pháp
 
-```
+```mccommand
 /event entity <target: SELECTION> <eventName: ENTITYEVENTS>
 ```
 
@@ -32,19 +32,19 @@ Kích hoạt một sự kiện (event) trên Entity được chỉ định, dùn
 
 ### Ví dụ
 
-```
+```mccommand
 /event entity @e[type=creeper] minecraft:become_charged
 ```
 
 Biến tất cả Creeper đang được tải trong World thành Creeper tích điện (Charged Creeper).
 
-```
+```mccommand
 /event entity @e[type=cow] minecraft:ageable_grow_up
 ```
 
 Làm tất cả Bò con đang được tải trong World lớn thành Bò trưởng thành ngay lập tức.
 
-```
+```mccommand
 /event entity @e[type=creeper,r=10] minecraft:start_exploding_forced
 ```
 

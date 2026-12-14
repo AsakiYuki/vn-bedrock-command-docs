@@ -20,7 +20,7 @@ Kiểm tra xem một Block nhất định có đang nằm ở một tọa độ 
 
 ## Cú pháp
 
-```
+```mccommand
 /testforblock <position: POSITION> <tileName: BLOCK> [blockStates: BLOCK_STATE_ARRAY]
 ```
 
@@ -34,19 +34,19 @@ Kiểm tra xem một Block nhất định có đang nằm ở một tọa độ 
 
 ### Ví dụ
 
-```
+```mccommand
 /testforblock 10 64 -5 stone
 ```
 
 Kiểm tra xem Block tại tọa độ `10 64 -5` có phải là Đá (`stone`) hay không.
 
-```
+```mccommand
 /testforblock ~ ~-1 ~ diamond_block
 ```
 
 Kiểm tra xem Block ngay bên dưới vị trí chạy lệnh có phải là Khối kim cương (`diamond_block`) hay không.
 
-```
+```mccommand
 /testforblock 0 65 0 lever ["open_bit"=true]
 ```
 

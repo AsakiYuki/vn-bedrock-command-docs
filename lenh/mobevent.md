@@ -20,7 +20,7 @@ Bật, tắt hoặc kiểm tra xem các sự kiện mob nào được phép di�
 
 ## Cú pháp
 
-```
+```mccommand
 /mobevent <event: MOBEVENT> [value: BOOLEAN]
 ```
 
@@ -34,19 +34,19 @@ Bật, tắt hoặc kiểm tra xem các sự kiện mob nào được phép di�
 
 ### Ví dụ
 
-```
+```mccommand
 /mobevent minecraft:wandering_trader_event false
 ```
 
 Tắt sự kiện Thương nhân lang thang xuất hiện trong World.
 
-```
+```mccommand
 /mobevent minecraft:pillager_patrols_event
 ```
 
 Hiển thị trạng thái hiện tại (bật hay tắt) của sự kiện đội tuần tra Pillager.
 
-```
+```mccommand
 /mobevent events_enabled false
 ```
 

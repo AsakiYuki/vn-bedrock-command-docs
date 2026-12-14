@@ -16,7 +16,7 @@ Thu hồi quyền OP của Player.
 
 ## Cú pháp
 
-```
+```mccommand
 /deop <player: SELECTION>
 ```
 
@@ -25,13 +25,13 @@ Thu hồi quyền OP của Player.
 
 ### Ví dụ
 
-```
+```mccommand
 /deop Steve
 ```
 
 Thu hồi quyền OP của Player tên `Steve`.
 
-```
+```mccommand
 /deop @a
 ```
 

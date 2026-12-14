@@ -20,7 +20,7 @@ Gửi tin nhắn trong khung chat tới các Player khác.
 
 ## Cú pháp
 
-```
+```mccommand
 /say <message: MESSAGE_ROOT>
 ```
 
@@ -29,19 +29,19 @@ Gửi tin nhắn trong khung chat tới các Player khác.
 
 ### Ví dụ
 
-```
+```mccommand
 /say Xin chào mọi người!
 ```
 
 Gửi tin nhắn `Xin chào mọi người!` vào khung chat cho mọi Player trong World.
 
-```
+```mccommand
 /say Chúc mừng @p đã về đích!
 ```
 
 Gửi tin nhắn vào khung chat, trong đó `@p` được thay bằng tên Player gần nơi chạy Command nhất.
 
-```
+```mccommand
 /say Đang có mặt: @a
 ```
 

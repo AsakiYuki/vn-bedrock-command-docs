@@ -20,7 +20,7 @@ title: /spawnpoint
 
 ## Cú pháp
 
-```
+```mccommand
 /spawnpoint [player: SELECTION] [spawnPos: POSITION_FLOAT]
 ```
 
@@ -33,19 +33,19 @@ title: /spawnpoint
 
 ### Ví dụ
 
-```
+```mccommand
 /spawnpoint
 ```
 
 Đặt điểm hồi sinh của bạn tại vị trí bạn đang đứng.
 
-```
+```mccommand
 /spawnpoint @a 0 70 0
 ```
 
 Đặt điểm hồi sinh của mọi Player tại tọa độ `0 70 0`.
 
-```
+```mccommand
 /spawnpoint @a ~ ~ ~
 ```
 

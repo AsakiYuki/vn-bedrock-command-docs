@@ -20,7 +20,7 @@ Khóa hoặc mở khóa chu kỳ ngày đêm trong World.
 
 ## Cú pháp
 
-```
+```mccommand
 /daylock [lock: BOOLEAN]
 ```
 
@@ -30,19 +30,19 @@ Khóa hoặc mở khóa chu kỳ ngày đêm trong World.
 
 ### Ví dụ
 
-```
+```mccommand
 /daylock true
 ```
 
 Khóa chu kỳ ngày đêm trong World.
 
-```
+```mccommand
 /daylock false
 ```
 
 Mở khóa chu kỳ ngày đêm, thời gian tiếp tục trôi bình thường.
 
-```
+```mccommand
 /alwaysday true
 ```
 

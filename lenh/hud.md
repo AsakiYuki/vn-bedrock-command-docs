@@ -20,7 +20,7 @@ title: /hud
 
 ## Cú pháp
 
-```
+```mccommand
 /hud <target: SELECTION> <visible: HUDVISIBILITY> [hud_element: HUDELEMENT]
 ```
 
@@ -49,25 +49,25 @@ title: /hud
 
 ### Ví dụ
 
-```
+```mccommand
 /hud @s hide
 ```
 
 Ẩn toàn bộ các thành phần HUD của bạn.
 
-```
+```mccommand
 /hud @a hide crosshair
 ```
 
 Ẩn tâm ngắm của mọi Player.
 
-```
+```mccommand
 /hud @s reset hotbar
 ```
 
 Khôi phục thanh công cụ của bạn về trạng thái hiển thị mặc định.
 
-```
+```mccommand
 /hud @a reset
 ```
 

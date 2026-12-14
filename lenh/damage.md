@@ -20,7 +20,7 @@ Gây sát thương lên các Entity được chỉ định.
 
 ## Cú pháp
 
-```
+```mccommand
 /damage <target: SELECTION> <amount: INT> [cause: DAMAGECAUSE]
 /damage <target: SELECTION> <amount: INT> <cause: DAMAGECAUSE> entity <damager: SELECTION>
 ```
@@ -37,19 +37,19 @@ Gây sát thương lên các Entity được chỉ định.
 
 ### Ví dụ
 
-```
+```mccommand
 /damage @s 4
 ```
 
 Bạn chịu 4 sát thương (2 tim).
 
-```
+```mccommand
 /damage @e[type=zombie] 6 fire
 ```
 
 Mọi Zombie trong World chịu 6 sát thương với nguyên nhân là `fire`.
 
-```
+```mccommand
 /damage @e[type=creeper,r=10] 10 entity_attack entity @s
 ```
 

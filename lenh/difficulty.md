@@ -20,7 +20,7 @@ Thay đổi mức độ khó của World.
 
 ## Cú pháp
 
-```
+```mccommand
 /difficulty <difficulty: DIFFICULTY>
 /difficulty <difficulty: INT>
 ```
@@ -32,19 +32,19 @@ Thay đổi mức độ khó của World.
 
 ### Ví dụ
 
-```
+```mccommand
 /difficulty peaceful
 ```
 
 Đặt độ khó của World thành Peaceful (Bình yên).
 
-```
+```mccommand
 /difficulty h
 ```
 
 Đặt độ khó của World thành Hard (Khó).
 
-```
+```mccommand
 /difficulty 2
 ```
 

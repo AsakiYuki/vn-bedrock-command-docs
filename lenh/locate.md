@@ -20,7 +20,7 @@ Hiển thị tọa độ của công trình (structure), quần xã sinh vật (
 
 ## Cú pháp
 
-```
+```mccommand
 /locate structure <structure: STRUCTUREFEATURE> [useNewChunksOnly: BOOLEAN]
 /locate biome <biome: BIOME>
 /locate poi <poi_type: POI_TYPE>
@@ -39,19 +39,19 @@ Hiển thị tọa độ của công trình (structure), quần xã sinh vật (
 
 ### Ví dụ
 
-```
+```mccommand
 /locate structure minecraft:village
 ```
 
 Hiển thị tọa độ của ngôi làng gần nhất tính từ vị trí chạy lệnh.
 
-```
+```mccommand
 /locate structure minecraft:ancient_city true
 ```
 
 Hiển thị tọa độ của Thành cổ (Ancient City) gần nhất chỉ nằm trong các chunk mới chưa từng được tải.
 
-```
+```mccommand
 /locate biome minecraft:cherry_grove
 ```
 

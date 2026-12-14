@@ -16,7 +16,7 @@ Quản lý danh sách allowlist (danh sách Player được phép tham gia serve
 
 ## Cú pháp
 
-```
+```mccommand
 /allowlist <action: ALLOWLISTACTION> [name: ID]
 ```
 
@@ -32,25 +32,25 @@ Quản lý danh sách allowlist (danh sách Player được phép tham gia serve
 
 ### Ví dụ
 
-```
+```mccommand
 /allowlist on
 ```
 
 Bật chế độ allowlist trên server.
 
-```
+```mccommand
 /allowlist add Steve
 ```
 
 Thêm Player tên `Steve` vào allowlist.
 
-```
+```mccommand
 /allowlist remove Steve
 ```
 
 Xóa Player tên `Steve` khỏi allowlist.
 
-```
+```mccommand
 /allowlist list
 ```
 

@@ -20,7 +20,7 @@ Lấp đầy toàn bộ hoặc một phần của vùng hình hộp chữ nhật
 
 ## Cú pháp
 
-```
+```mccommand
 /fill <from: POSITION> <to: POSITION> <tileName: BLOCK> <blockStates: BLOCK_STATE_ARRAY> [oldBlockHandling: FILLMODE]
 /fill <from: POSITION> <to: POSITION> <tileName: BLOCK> [oldBlockHandling: FILLMODE]
 /fill <from: POSITION> <to: POSITION> <tileName: BLOCK> <blockStates: BLOCK_STATE_ARRAY> replace [replaceTileName: BLOCK] [replaceBlockStates: BLOCK_STATE_ARRAY]
@@ -48,25 +48,25 @@ Lấp đầy toàn bộ hoặc một phần của vùng hình hộp chữ nhật
 
 ### Ví dụ
 
-```
+```mccommand
 /fill ~ ~ ~ ~5 ~2 ~5 stone
 ```
 
 Lấp đầy vùng hình hộp kích thước 6×3×6 Block tính từ vị trí chạy lệnh theo chiều dương các trục X, Y, Z bằng Đá (`stone`).
 
-```
+```mccommand
 /fill 0 64 0 10 70 10 glass hollow
 ```
 
 Tạo một khối hộp rỗng bằng Kính (`glass`) từ tọa độ `0 64 0` đến `10 70 10`, phần không gian bên trong trở thành `air`.
 
-```
+```mccommand
 /fill ~-5 ~-1 ~-5 ~5 ~-1 ~5 grass_block replace dirt
 ```
 
 Trong lớp phẳng 11×11 Block nằm ngay dưới vị trí chạy lệnh, chỉ thay các Block Đất (`dirt`) thành Block Cỏ (`grass_block`), các Block khác giữ nguyên.
 
-```
+```mccommand
 /fill 10 64 10 15 68 15 air
 ```
 

@@ -20,7 +20,7 @@ Thêm hoặc trừ điểm kinh nghiệm (XP) và cấp độ kinh nghiệm củ
 
 ## Cú pháp
 
-```
+```mccommand
 /xp <amount: INT> [player: SELECTION]
 /xp <amount: postfix_l> [player: SELECTION]
 ```
@@ -33,19 +33,19 @@ Thêm hoặc trừ điểm kinh nghiệm (XP) và cấp độ kinh nghiệm củ
 
 ### Ví dụ
 
-```
+```mccommand
 /xp 100
 ```
 
 Bạn nhận thêm 100 điểm kinh nghiệm.
 
-```
+```mccommand
 /xp 5L @a
 ```
 
 Mọi Player nhận thêm 5 cấp độ kinh nghiệm.
 
-```
+```mccommand
 /xp -3L @s
 ```
 

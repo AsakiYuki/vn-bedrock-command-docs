@@ -16,7 +16,7 @@ Tải lại các tệp cấu hình liên quan đến biến (variables), dữ li
 
 ## Cú pháp
 
-```
+```mccommand
 /reloadconfig
 ```
 
@@ -24,7 +24,7 @@ Lệnh này không có tham số.
 
 ### Ví dụ
 
-```
+```mccommand
 /reloadconfig
 ```
 

@@ -20,7 +20,7 @@ In danh sách các pack đang được nạp (pack stack) của phía client ho�
 
 ## Cú pháp
 
-```
+```mccommand
 /packstack <stackType: STACKTYPE> [verbose] [exclude-vanilla]
 ```
 
@@ -32,19 +32,19 @@ In danh sách các pack đang được nạp (pack stack) của phía client ho�
 
 ### Ví dụ
 
-```
+```mccommand
 /packstack client
 ```
 
 In danh sách pack stack ở phía client ra khung chat.
 
-```
+```mccommand
 /packstack server verbose
 ```
 
 In danh sách pack stack ở phía server kèm thông tin chi tiết hơn ra khung chat (CẦN KIỂM TRA).
 
-```
+```mccommand
 /packstack client verbose exclude-vanilla
 ```
 

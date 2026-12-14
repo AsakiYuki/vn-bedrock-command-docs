@@ -16,7 +16,7 @@ Kết nối đến một máy chủ WebSocket theo địa chỉ URL được cun
 
 ## Cú pháp
 
-```
+```mccommand
 /wsserver <serverUri: RAWTEXT>
 ```
 
@@ -24,13 +24,13 @@ Kết nối đến một máy chủ WebSocket theo địa chỉ URL được cun
 
 ### Ví dụ
 
-```
+```mccommand
 /wsserver ws://localhost:8080
 ```
 
 Thử kết nối đến máy chủ WebSocket đang chạy tại `ws://localhost:8080`.
 
-```
+```mccommand
 /connect ws://localhost:8080
 ```
 

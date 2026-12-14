@@ -20,7 +20,7 @@ Mở khóa hoặc khóa lại công thức chế tạo trong sổ công thức c
 
 ## Cú pháp
 
-```
+```mccommand
 /recipe give <player: SELECTION> <recipe: UNLOCKABLERECIPEVALUES>
 /recipe take <player: SELECTION> <recipe: UNLOCKABLERECIPEVALUES>
 ```
@@ -35,19 +35,19 @@ Mở khóa hoặc khóa lại công thức chế tạo trong sổ công thức c
 
 ### Ví dụ
 
-```
+```mccommand
 /recipe give @s *
 ```
 
 Mở khóa toàn bộ công thức trong sổ công thức của bạn.
 
-```
+```mccommand
 /recipe take @a *
 ```
 
 Khóa lại toàn bộ công thức trong sổ công thức của mọi Player.
 
-```
+```mccommand
 /recipe give @s wool_dye_wool_19_14
 ```
 

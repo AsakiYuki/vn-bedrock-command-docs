@@ -16,7 +16,7 @@ title: /setmaxplayers
 
 ## Cú pháp
 
-```
+```mccommand
 /setmaxplayers <maxPlayers: INT>
 ```
 
@@ -24,13 +24,13 @@ title: /setmaxplayers
 
 ### Ví dụ
 
-```
+```mccommand
 /setmaxplayers 10
 ```
 
 Đặt giới hạn tối đa là 10 Player cho phiên chơi hiện tại.
 
-```
+```mccommand
 /setmaxplayers 20
 ```
 

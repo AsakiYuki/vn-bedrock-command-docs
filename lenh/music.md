@@ -20,7 +20,7 @@ title: /music
 
 ## Cú pháp
 
-```
+```mccommand
 /music queue <trackName: ID> [volume: VAL] [fadeSeconds: VAL] [repeatMode: MUSICREPEATMODE]
 /music play <trackName: ID> [volume: VAL] [fadeSeconds: VAL] [repeatMode: MUSICREPEATMODE]
 /music stop [fadeSeconds: VAL]
@@ -42,31 +42,31 @@ title: /music
 
 ### Ví dụ
 
-```
+```mccommand
 /music play record.cat
 ```
 
 Phát ngay bản nhạc `record.cat` cho mọi Player trong World.
 
-```
+```mccommand
 /music play music.game 0.8 2 loop
 ```
 
 Phát ngay bản nhạc `music.game` với âm lượng `0.8`, tăng dần âm lượng trong `2` giây và lặp lại liên tục.
 
-```
+```mccommand
 /music queue record.pigstep 1 0 play_once
 ```
 
 Thêm bản nhạc `record.pigstep` vào hàng đợi để phát một lần sau khi bản nhạc hiện tại kết thúc.
 
-```
+```mccommand
 /music volume 0.5
 ```
 
 Chỉnh âm lượng bản nhạc đang phát xuống `0.5`.
 
-```
+```mccommand
 /music stop 3
 ```
 

@@ -20,7 +20,7 @@ Hẹn lịch chạy một Function sau một khoảng thời gian nhất định
 
 ## Cú pháp
 
-```
+```mccommand
 /schedule delay add <function: PATHCOMMAND> <time: INT> [DelayMode: DELAYMODE]
 /schedule delay add <function: PATHCOMMAND> <time: postfix_s> [DelayMode: DELAYMODE]
 /schedule clear <function: PATHCOMMAND>
@@ -45,25 +45,25 @@ Ngoài ra còn một số dạng ít dùng hơn.
 
 ### Ví dụ
 
-```
+```mccommand
 /schedule delay add my_pack/start_game 100
 ```
 
 Hẹn chạy Function `my_pack/start_game` sau 100 tick (5 giây).
 
-```
+```mccommand
 /schedule delay add my_pack/spawn_wave 10s append
 ```
 
 Thêm một lịch chạy Function `my_pack/spawn_wave` sau 10 giây mà không ghi đè lịch đã hẹn trước đó của Function này.
 
-```
+```mccommand
 /schedule on_area_loaded add 0 0 0 50 100 50 my_pack/setup_arena
 ```
 
 Chạy Function `my_pack/setup_arena` khi khu vực từ tọa độ `0 0 0` đến `50 100 50` được tải trong World.
 
-```
+```mccommand
 /schedule clear my_pack/spawn_wave
 ```
 

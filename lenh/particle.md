@@ -20,7 +20,7 @@ Tạo hiệu ứng hạt (particle) tại một vị trí trong World.
 
 ## Cú pháp
 
-```
+```mccommand
 /particle <effect: ID> [position: POSITION_FLOAT]
 ```
 
@@ -32,19 +32,19 @@ Tạo hiệu ứng hạt (particle) tại một vị trí trong World.
 
 ### Ví dụ
 
-```
+```mccommand
 /particle minecraft:heart_particle
 ```
 
 Tạo hiệu ứng hạt trái tim ngay tại vị trí chạy Command.
 
-```
+```mccommand
 /particle minecraft:heart_particle ~ ~2 ~
 ```
 
 Tạo hiệu ứng hạt trái tim ở vị trí cao hơn nơi chạy Command 2 Block.
 
-```
+```mccommand
 /particle minecraft:basic_flame_particle 100 65 -20
 ```
 

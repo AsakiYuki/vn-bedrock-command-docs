@@ -20,7 +20,7 @@ Thêm hoặc xóa hiệu ứng sương mù (fog) cho Player.
 
 ## Cú pháp
 
-```
+```mccommand
 /fog <victim: SELECTION> push <fogId: ID> <userProvidedId: ID>
 /fog <victim: SELECTION> <mode: DELETE> <userProvidedId: ID>
 ```
@@ -37,19 +37,19 @@ Thêm hoặc xóa hiệu ứng sương mù (fog) cho Player.
 
 ### Ví dụ
 
-```
+```mccommand
 /fog @s push minecraft:fog_hell nether_fog
 ```
 
 Áp dụng hiệu ứng sương mù kiểu Nether cho bạn và gắn nhãn là `nether_fog`.
 
-```
+```mccommand
 /fog @a pop nether_fog
 ```
 
 Xóa lớp sương mù mang nhãn `nether_fog` được thêm gần nhất khỏi mọi Player.
 
-```
+```mccommand
 /fog @a remove nether_fog
 ```
 

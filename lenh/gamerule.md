@@ -20,7 +20,7 @@ title: /gamerule
 
 ## Cú pháp
 
-```
+```mccommand
 /gamerule
 /gamerule playerwaypoints <value: PLAYERWAYPOINTSVALUES>
 /gamerule <rule: BOOLGAMERULE> [value: BOOLEAN]
@@ -41,31 +41,31 @@ title: /gamerule
 
 ### Ví dụ
 
-```
+```mccommand
 /gamerule
 ```
 
 Hiển thị danh sách các luật trong World cùng giá trị hiện tại của chúng.
 
-```
+```mccommand
 /gamerule keepinventory true
 ```
 
 Bật giữ vật phẩm trong kho đồ khi Player chết.
 
-```
+```mccommand
 /gamerule keepinventory
 ```
 
 Hiển thị giá trị hiện tại của luật `keepinventory`.
 
-```
+```mccommand
 /gamerule randomtickspeed 3
 ```
 
 Đặt giá trị của luật `randomtickspeed` thành `3`.
 
-```
+```mccommand
 /gamerule playerwaypoints off
 ```
 

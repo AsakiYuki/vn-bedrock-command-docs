@@ -22,7 +22,7 @@ Dịch chuyển Player hoặc Entity tới một tọa độ, hoặc tới chỗ
 
 Dịch chuyển chính người chạy lệnh:
 
-```
+```mccommand
 /tp <destination: x y z>
 /tp <destination: x y z> [yRot] [xRot]
 /tp <destination: x y z> facing <lookAtPosition: x y z>
@@ -32,7 +32,7 @@ Dịch chuyển chính người chạy lệnh:
 
 Dịch chuyển một mục tiêu khác: thêm `<victim: target>` vào ngay sau `/tp`.
 
-```
+```mccommand
 /tp <victim: target> <destination: x y z>
 /tp <victim: target> <destination: target>
 ```
@@ -48,25 +48,25 @@ Dịch chuyển một mục tiêu khác: thêm `<victim: target>` vào ngay sau 
 
 ### Ví dụ
 
-```
+```mccommand
 /tp @s 100 64 -200
 ```
 
 Bạn đến tọa độ 100 64 -200.
 
-```
+```mccommand
 /tp @a ~ ~10 ~
 ```
 
 Mọi Player bị dịch chuyển về cùng một điểm, cao hơn 10 Block so với **nơi chạy lệnh**.
 
-```
+```mccommand
 /execute as @a at @s run tp @s ~ ~10 ~
 ```
 
 Mỗi Player được nâng lên 10 Block so với chỗ đang đứng của chính họ.
 
-```
+```mccommand
 /tp @s @p[name=Alex]
 ```
 

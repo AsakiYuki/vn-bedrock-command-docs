@@ -20,7 +20,7 @@ Phát một âm thanh cho Player.
 
 ## Cú pháp
 
-```
+```mccommand
 /playsound <sound: ID> [player: SELECTION] [position: POSITION_FLOAT] [volume: VAL] [pitch: VAL] [minimumVolume: VAL]
 ```
 
@@ -39,19 +39,19 @@ Phát một âm thanh cho Player.
 
 ### Ví dụ
 
-```
+```mccommand
 /playsound random.levelup @s
 ```
 
 Phát âm thanh lên cấp cho chính bạn.
 
-```
+```mccommand
 /playsound mob.villager.yes @a ~ ~ ~ 1 1.5
 ```
 
 Phát âm thanh dân làng đồng ý tại vị trí chạy lệnh cho mọi Player, với âm lượng `1` và cao độ `1.5` (tiếng cao hơn bình thường).
 
-```
+```mccommand
 /playsound note.pling @a 100 64 200 1 1 0.5
 ```
 

@@ -20,7 +20,7 @@ Thay đổi một Block tại tọa độ chỉ định thành một Block khác
 
 ## Cú pháp
 
-```
+```mccommand
 /setblock <position: POSITION> <tileName: BLOCK> <blockStates: BLOCK_STATE_ARRAY> [oldBlockHandling: SETBLOCKMODE]
 /setblock <position: POSITION> <tileName: BLOCK> [oldBlockHandling: SETBLOCKMODE]
 ```
@@ -38,25 +38,25 @@ Thay đổi một Block tại tọa độ chỉ định thành một Block khác
 
 ### Ví dụ
 
-```
+```mccommand
 /setblock ~ ~-1 ~ diamond_block
 ```
 
 Đặt một Khối kim cương ngay bên dưới vị trí chạy lệnh 1 ô, thay thế Block cũ nếu có.
 
-```
+```mccommand
 /setblock 10 64 20 air destroy
 ```
 
 Phá hủy Block tại tọa độ `10 64 20` (rơi vật phẩm nếu Block đó có rơi) và thay bằng không khí.
 
-```
+```mccommand
 /setblock ~ ~2 ~ glass keep
 ```
 
 Đặt một Block Kính cao hơn vị trí chạy lệnh 2 ô, nhưng chỉ đặt khi ô đó đang là không khí (`air`).
 
-```
+```mccommand
 /setblock ~ ~-1 ~ oak_log ["pillar_axis"="x"] replace
 ```
 

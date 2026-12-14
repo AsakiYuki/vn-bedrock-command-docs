@@ -20,7 +20,7 @@ Bật hoặc tắt thời tiết mưa trong World (chuyển đổi qua lại gi�
 
 ## Cú pháp
 
-```
+```mccommand
 /toggledownfall
 ```
 
@@ -28,7 +28,7 @@ Lệnh này không có tham số.
 
 ### Ví dụ
 
-```
+```mccommand
 /toggledownfall
 ```
 

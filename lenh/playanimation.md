@@ -20,7 +20,7 @@ Cho một hoặc nhiều Entity phát một animation dùng một lần. Lệnh 
 
 ## Cú pháp
 
-```
+```mccommand
 /playanimation <entity: SELECTION> <animation: ID> [next_state: ID] [blend_out_time: VAL] [stop_expression: ID] [controller: ID]
 ```
 
@@ -39,19 +39,19 @@ Cho một hoặc nhiều Entity phát một animation dùng một lần. Lệnh 
 
 ### Ví dụ
 
-```
+```mccommand
 /playanimation @e[type=creeper] animation.creeper.swelling
 ```
 
 Mọi Creeper trong World phát animation phồng người (`animation.creeper.swelling`).
 
-```
+```mccommand
 /playanimation @s animation.creeper.swelling default 2
 ```
 
 Bạn phát animation `animation.creeper.swelling`, sau đó chuyển mượt trong 2 giây rồi về trạng thái `default`.
 
-```
+```mccommand
 /playanimation @a animation.player.sleeping default 0 "query.is_sneaking"
 ```
 

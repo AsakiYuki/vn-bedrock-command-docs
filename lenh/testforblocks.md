@@ -20,7 +20,7 @@ Kiểm tra xem các Block trong hai vùng có khớp với nhau hay không.
 
 ## Cú pháp
 
-```
+```mccommand
 /testforblocks <begin: POSITION> <end: POSITION> <destination: POSITION> [mode: TESTFORBLOCKSMODE]
 ```
 
@@ -33,19 +33,19 @@ Kiểm tra xem các Block trong hai vùng có khớp với nhau hay không.
 
 ### Ví dụ
 
-```
+```mccommand
 /testforblocks 0 64 0 2 66 2 10 64 10
 ```
 
 Kiểm tra xem vùng Block từ `10 64 10` đến `12 66 12` có giống hệt vùng mẫu từ `0 64 0` đến `2 66 2` hay không (bao gồm cả Block không khí).
 
-```
+```mccommand
 /testforblocks 0 64 0 2 66 2 10 64 10 masked
 ```
 
 Kiểm tra xem vùng Block từ `10 64 10` đến `12 66 12` có khớp với vùng mẫu từ `0 64 0` đến `2 66 2` hay không, bỏ qua các ô không khí trong vùng mẫu.
 
-```
+```mccommand
 /testforblocks ~ ~-2 ~ ~2 ~ ~2 ~5 ~-2 ~ all
 ```
 

@@ -20,7 +20,7 @@ title: /camera
 
 ## Cú pháp
 
-```
+```mccommand
 /camera <players: SELECTION> set <preset: CAMERAPRESETS> [default]
 /camera <players: SELECTION> set <preset: CAMERAPRESETS> pos <position: POSITION_FLOAT> rot <xRot: RVAL> <yRot: RVAL>
 /camera <players: SELECTION> set <preset: CAMERAPRESETS> ease <easeTime: VAL> <easeType: EASING> pos <position: POSITION_FLOAT> facing <lookAtEntity: SELECTION>
@@ -55,25 +55,25 @@ Ngoài ra còn một số dạng ít dùng hơn.
 
 ### Ví dụ
 
-```
+```mccommand
 /camera @s set minecraft:free pos ~ ~5 ~-5 rot 30 0
 ```
 
 Đặt camera của bạn sang kiểu tự do (`minecraft:free`) tại vị trí cao hơn 5 Block và lệch -5 Block theo trục Z so với nơi chạy lệnh, với góc xoay dọc 30 và góc xoay ngang 0.
 
-```
+```mccommand
 /camera @s set minecraft:free ease 2 in_out_sine pos 100 70 100 facing @s
 ```
 
 Di chuyển mượt camera của bạn trong 2 giây theo kiểu `in_out_sine` đến tọa độ `100 70 100` và hướng về phía bạn.
 
-```
+```mccommand
 /camera @a fade time 1 2 1 color 0 0 0
 ```
 
 Làm màn hình của mọi Player mờ dần sang màu đen trong 1 giây, giữ nguyên 2 giây rồi sáng trở lại trong 1 giây.
 
-```
+```mccommand
 /camera @s clear
 ```
 

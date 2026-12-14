@@ -20,7 +20,7 @@ Quản lý các thẻ (tag) gắn trên Entity (thêm, xóa hoặc xem danh sác
 
 ## Cú pháp
 
-```
+```mccommand
 /tag <entity: WILDCARDSELECTION> <action: TAGCHANGEACTION> <name: TAGVALUES>
 /tag <entity: WILDCARDSELECTION> list
 ```
@@ -36,25 +36,25 @@ Quản lý các thẻ (tag) gắn trên Entity (thêm, xóa hoặc xem danh sác
 
 ### Ví dụ
 
-```
+```mccommand
 /tag @s add vip
 ```
 
 Gắn tag `vip` cho chính bạn.
 
-```
+```mccommand
 /tag @a remove vip
 ```
 
 Xóa tag `vip` khỏi mọi Player đang có tag đó.
 
-```
+```mccommand
 /tag @e[type=zombie] add boss
 ```
 
 Gắn tag `boss` cho tất cả zombie đang tải trong World.
 
-```
+```mccommand
 /tag @s list
 ```
 

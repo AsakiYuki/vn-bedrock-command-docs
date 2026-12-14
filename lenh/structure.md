@@ -20,7 +20,7 @@ Lưu, tải hoặc xóa một cấu trúc (gồm Block và Entity) trong World.
 
 ## Cú pháp
 
-```
+```mccommand
 /structure save <name: ID> <from: POSITION> <to: POSITION> [saveMode: STRUCTURESAVEMODE]
 /structure save <name: ID> <from: POSITION> <to: POSITION> [includeEntities: BOOLEAN] [saveMode: STRUCTURESAVEMODE] [includeBlocks: BOOLEAN]
 /structure delete <name: ID>
@@ -46,25 +46,25 @@ Lưu, tải hoặc xóa một cấu trúc (gồm Block và Entity) trong World.
 
 ### Ví dụ
 
-```
+```mccommand
 /structure save nha_nho 0 64 0 5 68 5 disk
 ```
 
 Lưu vùng từ tọa độ `0 64 0` đến `5 68 5` thành cấu trúc tên `nha_nho` vào dữ liệu World.
 
-```
+```mccommand
 /structure load nha_nho ~5 ~ ~
 ```
 
 Tải cấu trúc `nha_nho` tại vị trí cách nơi chạy lệnh 5 Block theo trục X.
 
-```
+```mccommand
 /structure load nha_nho 20 64 20 90_degrees none layer_by_layer 5
 ```
 
 Tải cấu trúc `nha_nho` tại tọa độ `20 64 20`, xoay 90 độ, không lật đối xứng và dựng dần từng lớp trong 5 giây.
 
-```
+```mccommand
 /structure delete nha_nho
 ```
 

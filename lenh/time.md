@@ -20,7 +20,7 @@ Thay đổi, tạm dừng, tiếp tục hoặc kiểm tra thời gian trong Worl
 
 ## Cú pháp
 
-```
+```mccommand
 /time add <amount: INT>
 /time set <amount: INT>
 /time set <timeMarkerName: CLOCK_TIMEMARKER_NAME> [timeMarkerOccurrence: TIMEMARKEROCCURRENCE]
@@ -51,43 +51,43 @@ Thay đổi, tạm dừng, tiếp tục hoặc kiểm tra thời gian trong Worl
 
 ### Ví dụ
 
-```
+```mccommand
 /time set 1000
 ```
 
 Đặt thời gian của World về 1000 tick.
 
-```
+```mccommand
 /time add 6000
 ```
 
 Cộng thêm 6000 tick vào thời gian hiện tại của World.
 
-```
+```mccommand
 /time set day
 ```
 
 Chuyển thời gian sang ban ngày (tên mốc CẦN KIỂM TRA).
 
-```
+```mccommand
 /time query daytime
 ```
 
 Hiển thị số tick đã trôi qua trong ngày hiện tại.
 
-```
+```mccommand
 /time pause
 ```
 
 Tạm dừng thời gian trong World.
 
-```
+```mccommand
 /time resume
 ```
 
 Cho thời gian trong World chạy lại bình thường.
 
-```
+```mccommand
 /time of minecraft:overworld query time
 ```
 

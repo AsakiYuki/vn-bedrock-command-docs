@@ -20,7 +20,7 @@ Tạo và thả vật phẩm từ bảng loot (loot table) vào World, đưa cho
 
 ## Cú pháp
 
-```
+```mccommand
 /loot spawn <position: POSITION_FLOAT> loot <loot_table: ID> [<tool>|mainhand|offhand: TOOL]
 /loot give <players: SELECTION> loot <loot_table: ID> [<tool>|mainhand|offhand: TOOL]
 /loot give <players: SELECTION> kill <entity: SELECTION> [<tool>|mainhand|offhand: TOOL]
@@ -53,25 +53,25 @@ Ngoài ra còn một số dạng ít dùng hơn.
 
 ### Ví dụ
 
-```
+```mccommand
 /loot give @s loot "chests/simple_dungeon"
 ```
 
 Đưa cho bạn các vật phẩm ngẫu nhiên từ bảng loot rương ngục tối (`chests/simple_dungeon`).
 
-```
+```mccommand
 /loot spawn ~ ~1 ~ loot "entities/zombie"
 ```
 
 Thả các vật phẩm từ bảng loot của Zombie tại vị trí cao hơn nơi chạy lệnh 1 Block.
 
-```
+```mccommand
 /loot give @s kill @e[type=zombie,c=1] mainhand
 ```
 
 Đưa cho bạn các vật phẩm giống như khi giết 1 Zombie gần nhất bằng vật phẩm đang cầm ở tay chính, mà không làm Zombie đó chết.
 
-```
+```mccommand
 /loot insert ~ ~-1 ~ loot "chests/simple_dungeon"
 ```
 

@@ -20,7 +20,7 @@ Liệt kê các Player đang trực tuyến trong World hoặc trên server.
 
 ## Cú pháp
 
-```
+```mccommand
 /list
 ```
 
@@ -28,7 +28,7 @@ Lệnh này không có tham số.
 
 ### Ví dụ
 
-```
+```mccommand
 /list
 ```
 

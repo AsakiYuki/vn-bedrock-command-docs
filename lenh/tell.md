@@ -20,7 +20,7 @@ Gửi tin nhắn riêng cho một hoặc nhiều Player.
 
 ## Cú pháp
 
-```
+```mccommand
 /tell <target: SELECTION> <message: MESSAGE_ROOT>
 ```
 
@@ -31,19 +31,19 @@ Gửi tin nhắn riêng cho một hoặc nhiều Player.
 
 ### Ví dụ
 
-```
+```mccommand
 /tell Steve Xin chao!
 ```
 
 Gửi tin nhắn riêng `Xin chao!` cho Player tên `Steve`.
 
-```
+```mccommand
 /tell @a Chuan bi bat dau!
 ```
 
 Gửi tin nhắn riêng `Chuan bi bat dau!` đến mọi Player trong World.
 
-```
+```mccommand
 /w @p Ban vua tim thay loi di bi mat.
 ```
 

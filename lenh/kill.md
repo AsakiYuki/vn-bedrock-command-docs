@@ -20,7 +20,7 @@ Giết Entity (Player, mob, vật phẩm rơi trên đất, v.v.).
 
 ## Cú pháp
 
-```
+```mccommand
 /kill [target: SELECTION]
 ```
 
@@ -30,19 +30,19 @@ Giết Entity (Player, mob, vật phẩm rơi trên đất, v.v.).
 
 ### Ví dụ
 
-```
+```mccommand
 /kill
 ```
 
 Bạn tự giết chính mình.
 
-```
+```mccommand
 /kill @e[type=item]
 ```
 
 Xóa toàn bộ vật phẩm đang rơi trên đất trong các vùng đang được tải.
 
-```
+```mccommand
 /kill @e[type=!player]
 ```
 

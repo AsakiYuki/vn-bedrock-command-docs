@@ -20,7 +20,7 @@ title: /kick
 
 ## Cú pháp
 
-```
+```mccommand
 /kick <name: SELECTION> <reason: MESSAGE_ROOT>
 ```
 
@@ -31,19 +31,19 @@ title: /kick
 
 ### Ví dụ
 
-```
+```mccommand
 /kick Steve Vi phạm nội quy
 ```
 
 Đuổi Player tên `Steve` ra khỏi server với lý do `Vi phạm nội quy`.
 
-```
+```mccommand
 /kick "Alex 01" AFK quá lâu
 ```
 
 Đuổi Player tên `Alex 01` ra khỏi server với lý do `AFK quá lâu`.
 
-```
+```mccommand
 /kick @r Hết lượt chơi
 ```
 

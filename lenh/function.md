@@ -20,7 +20,7 @@ Chạy tất cả các Command có trong một file Function (`.mcfunction`) tư
 
 ## Cú pháp
 
-```
+```mccommand
 /function <name: PATHCOMMAND>
 ```
 
@@ -30,13 +30,13 @@ Chạy tất cả các Command có trong một file Function (`.mcfunction`) tư
 
 ### Ví dụ
 
-```
+```mccommand
 /function setup
 ```
 
 Chạy toàn bộ các Command trong file `functions/setup.mcfunction` của Behavior Pack đang bật trong World.
 
-```
+```mccommand
 /function minigame/start
 ```
 

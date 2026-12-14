@@ -20,7 +20,7 @@ Thêm phù phép (enchantment) vào vật phẩm Player đang cầm trên tay.
 
 ## Cú pháp
 
-```
+```mccommand
 /enchant <player: SELECTION> <enchantmentName: ENCHANT> [level: INT]
 /enchant <player: SELECTION> <enchantmentId: INT> [level: INT]
 ```
@@ -36,19 +36,19 @@ Thêm phù phép (enchantment) vào vật phẩm Player đang cầm trên tay.
 
 ### Ví dụ
 
-```
+```mccommand
 /enchant @s sharpness
 ```
 
 Thêm phù phép `sharpness` cấp 1 vào vật phẩm bạn đang cầm trên tay (ví dụ: kiếm hoặc rìu).
 
-```
+```mccommand
 /enchant @s unbreaking 3
 ```
 
 Thêm phù phép `unbreaking` cấp 3 vào vật phẩm bạn đang cầm trên tay.
 
-```
+```mccommand
 /enchant @a mending
 ```
 

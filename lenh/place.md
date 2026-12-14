@@ -20,7 +20,7 @@ title: /place
 
 ## Cú pháp
 
-```
+```mccommand
 /place structure <structure: JIGSAWSTRUCTURE> [pos: POSITION] [ignoreStartHeight: BOOLEAN] [keepJigsaws: BOOLEAN] [includeEntities: BOOLEAN] [liquidSettings: LIQUIDSETTINGS]
 /place jigsaw <pool: PATHCOMMAND> <jigsawTarget: ID> <maxDepth: INT> [pos: POSITION] [keepJigsaws: BOOLEAN] [includeEntities: BOOLEAN] [liquidSettings: LIQUIDSETTINGS]
 /place feature <feature: FEATURES> [position: POSITION]
@@ -47,25 +47,25 @@ title: /place
 
 ### Ví dụ
 
-```
+```mccommand
 /place structure minecraft:trial_chambers ~ ~ ~
 ```
 
 Đặt cấu trúc Trial Chambers tại vị trí chạy lệnh.
 
-```
+```mccommand
 /place structure minecraft:trail_ruins ~ ~ ~ false false true ignore_waterlogging
 ```
 
 Đặt cấu trúc Trail Ruins tại vị trí chạy lệnh, không bỏ qua độ cao bắt đầu, không giữ lại Jigsaw Block, có đặt kèm Entity và bỏ qua trạng thái ngập nước.
 
-```
+```mccommand
 /place feature minecraft:copper_ore_feature ~ ~-5 ~
 ```
 
 Đặt feature quặng đồng tại vị trí thấp hơn nơi chạy lệnh 5 Block.
 
-```
+```mccommand
 /place featurerule minecraft:small_dripstone_feature ~ ~ ~
 ```
 

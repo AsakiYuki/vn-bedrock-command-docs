@@ -20,7 +20,7 @@ Hiển thị danh sách Command hoặc xem hướng dẫn và cú pháp của m�
 
 ## Cú pháp
 
-```
+```mccommand
 /help [command: COMMANDNAME]
 /help <page: INT>
 ```
@@ -32,25 +32,25 @@ Hiển thị danh sách Command hoặc xem hướng dẫn và cú pháp của m�
 
 ### Ví dụ
 
-```
+```mccommand
 /help
 ```
 
 Hiển thị trang đầu tiên của danh sách Command.
 
-```
+```mccommand
 /help 2
 ```
 
 Hiển thị trang 2 của danh sách Command.
 
-```
+```mccommand
 /help give
 ```
 
 Hiển thị mô tả và cú pháp của Command `/give`.
 
-```
+```mccommand
 /? teleport
 ```
 
