@@ -20,3 +20,5 @@ Wiki tiếng Việt về Command trong **Minecraft Bedrock Edition**: lệnh nà
 | Trang | Nội dung |
 |---|---|
 | [/give](./lenh/give.md) | Đưa vật phẩm cho Player |
+| [/effect](./lenh/effect.md) | Thêm hoặc xóa hiệu ứng |
+| [/teleport (/tp)](./lenh/teleport.md) | Dịch chuyển Player hoặc Entity |
