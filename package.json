@@ -1,0 +1,10 @@
+{
+	"name": "vn-bedrock-command-docs",
+	"private": true,
+	"type": "module",
+	"description": "Tài liệu lệnh Minecraft Bedrock bằng tiếng Việt",
+	"scripts": {
+		"check": "node scripts/check.mjs",
+		"syntax": "node scripts/syntax.mjs"
+	}
+}
